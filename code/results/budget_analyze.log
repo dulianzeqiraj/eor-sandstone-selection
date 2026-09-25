@@ -1,0 +1,44 @@
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+proxy nominees (start time is outside its physics, set to 0):
+    2.4000    0.6250         0
+    2.0522    0.6250         0
+    1.7043    0.6250         0
+surrogate on 5 points: in sample rms 0.0306 MUSD
+surrogate 5 nominees:
+    2.4000    1.0000         0
+    2.4000    0.8618         0
+surrogate on 8 points: in sample rms 0.0279 MUSD
+surrogate 8 nominees:
+    2.4000    0.5855         0
+    2.4000    0.4474         0
+7 designs to verify on 7 workers
+=== verifikimet: 7 punetore, 08:23:20 ===
+=== verifikuar, 09:34:59 ===
+NOT VERIFIED: surr5 nominee slug 2.400 c 1.000 start 0.000, the simulator did not converge on it
+=== TABLE 8, BEST VERIFIED OBJECTIVE BY ROUTE, MUSD ===
+     B        direct         proxy     surrogate
+     6     186.9736      193.2852*          NaN 
+     9     190.1831      193.2852*     190.1633*
+    12     190.4423      193.2852*     193.5924*
+* lower bound, the route hit a declared cap
+gaps against the direct route:
+  B  6: proxy +3.38%, surrogate NaN%
+  B  9: proxy +1.63%, surrogate -0.01%
+  B 12: proxy +1.49%, surrogate +1.65%
+direct route best overall: 191.6139 MUSD at slug 1.400 c 0.562 start 0.000
+Saved: results/res_budget.mat

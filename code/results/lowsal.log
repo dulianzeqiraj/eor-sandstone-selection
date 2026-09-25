@@ -1,0 +1,401 @@
+
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+lowsal build: swc 0.201, sor HS 0.150 -> LS 0.100, salinity 35 -> 1.75 kg/m3
+=== LOW SALINITY ON THE EGG BASELINE ===
+declared: 35 to 1.75 kg/m3, dSor 0.050, water endpoint x0.90
+
+[null test] high salinity everywhere, full schedule
+Solving timestep 001/123:                                -> 1 Day
+Solving timestep 002/123: 1 Day                          -> 5 Days
+Solving timestep 003/123: 5 Days                         -> 15 Days
+Solving timestep 004/123: 15 Days                        -> 30 Days
+Solving timestep 005/123: 30 Days                        -> 60 Days
+Solving timestep 006/123: 60 Days                        -> 90 Days
+Solving timestep 007/123: 90 Days                        -> 120 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In run_lowsal (line 53)
+] 
+Solver failure after 2 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solving timestep 008/123: 120 Days                       -> 150 Days
+Solving timestep 009/123: 150 Days                       -> 180 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In run_lowsal (line 53)
+] 
+Solver failure after 2 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solving timestep 010/123: 180 Days                       -> 210 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In run_lowsal (line 53)
+] 
+Solver failure after 2 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solving timestep 011/123: 210 Days                       -> 240 Days
+Solving timestep 012/123: 240 Days                       -> 270 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In run_lowsal (line 53)
+] 
+Solver failure after 2 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solving timestep 013/123: 270 Days                       -> 300 Days
+Solving timestep 014/123: 300 Days                       -> 330 Days
+Solving timestep 015/123: 330 Days                       -> 360 Days
+Solving timestep 016/123: 360 Days                       -> 1 Year, 24 Days, 18.18 Hours
+Solving timestep 017/123: 1 Year, 24 Days, 18.18 Hours   -> 1 Year, 54 Days, 18.18 Hours
+Solving timestep 018/123: 1 Year, 54 Days, 18.18 Hours   -> 1 Year, 84 Days, 18.18 Hours
+Solving timestep 019/123: 1 Year, 84 Days, 18.18 Hours   -> 1 Year, 114 Days, 18.18 Hours
+Solving timestep 020/123: 1 Year, 114 Days, 18.18 Hours  -> 1 Year, 144 Days, 18.18 Hours
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In run_lowsal (line 53)
+] 
+Solver failure after 2 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solving timestep 021/123: 1 Year, 144 Days, 18.18 Hours  -> 1 Year, 174 Days, 18.18 Hours
+Solving timestep 022/123: 1 Year, 174 Days, 18.18 Hours  -> 1 Year, 204 Days, 18.18 Hours
+Solving timestep 023/123: 1 Year, 204 Days, 18.18 Hours  -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 024/123: 1 Year, 234 Days, 18.18 Hours  -> 1 Year, 264 Days, 18.18 Hours
+Solving timestep 025/123: 1 Year, 264 Days, 18.18 Hours  -> 1 Year, 294 Days, 18.18 Hours
+Solving timestep 026/123: 1 Year, 294 Days, 18.18 Hours  -> 1 Year, 324 Days, 18.18 Hours
+Solving timestep 027/123: 1 Year, 324 Days, 18.18 Hours  -> 1 Year, 354 Days, 18.18 Hours
+Solving timestep 028/123: 1 Year, 354 Days, 18.18 Hours  -> 2 Years, 19 Days, 12.36 Hours
+Solving timestep 029/123: 2 Years, 19 Days, 12.36 Hours  -> 2 Years, 49 Days, 12.36 Hours
+Solving timestep 030/123: 2 Years, 49 Days, 12.36 Hours  -> 2 Years, 79 Days, 12.36 Hours
+Solving timestep 031/123: 2 Years, 79 Days, 12.36 Hours  -> 2 Years, 109 Days, 12.36 Hours
+Solving timestep 032/123: 2 Years, 109 Days, 12.36 Hours -> 2 Years, 139 Days, 12.36 Hours
+Solving timestep 033/123: 2 Years, 139 Days, 12.36 Hours -> 2 Years, 169 Days, 12.36 Hours
+Solving timestep 034/123: 2 Years, 169 Days, 12.36 Hours -> 2 Years, 199 Days, 12.36 Hours
+Solving timestep 035/123: 2 Years, 199 Days, 12.36 Hours -> 2 Years, 229 Days, 12.36 Hours
+Solving timestep 036/123: 2 Years, 229 Days, 12.36 Hours -> 2 Years, 259 Days, 12.36 Hours
+Solving timestep 037/123: 2 Years, 259 Days, 12.36 Hours -> 2 Years, 289 Days, 12.36 Hours
+Solving timestep 038/123: 2 Years, 289 Days, 12.36 Hours -> 2 Years, 319 Days, 12.36 Hours
+Solving timestep 039/123: 2 Years, 319 Days, 12.36 Hours -> 2 Years, 349 Days, 12.36 Hours
+Solving timestep 040/123: 2 Years, 349 Days, 12.36 Hours -> 3 Years, 14 Days, 6.54 Hours
+Solving timestep 041/123: 3 Years, 14 Days, 6.54 Hours   -> 3 Years, 44 Days, 6.54 Hours
+Solving timestep 042/123: 3 Years, 44 Days, 6.54 Hours   -> 3 Years, 74 Days, 6.54 Hours
+Solving timestep 043/123: 3 Years, 74 Days, 6.54 Hours   -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 044/123: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 134 Days, 6.54 Hours
+Solving timestep 045/123: 3 Years, 134 Days, 6.54 Hours  -> 3 Years, 164 Days, 6.54 Hours
+Solving timestep 046/123: 3 Years, 164 Days, 6.54 Hours  -> 3 Years, 194 Days, 6.54 Hours
+Solving timestep 047/123: 3 Years, 194 Days, 6.54 Hours  -> 3 Years, 224 Days, 6.54 Hours
+Solving timestep 048/123: 3 Years, 224 Days, 6.54 Hours  -> 3 Years, 254 Days, 6.54 Hours
+Solving timestep 049/123: 3 Years, 254 Days, 6.54 Hours  -> 3 Years, 284 Days, 6.54 Hours
+Solving timestep 050/123: 3 Years, 284 Days, 6.54 Hours  -> 3 Years, 314 Days, 6.54 Hours
+Solving timestep 051/123: 3 Years, 314 Days, 6.54 Hours  -> 3 Years, 344 Days, 6.54 Hours
+Solving timestep 052/123: 3 Years, 344 Days, 6.54 Hours  -> 4 Years, 9 Days, 2592.00 Seconds
+Solving timestep 053/123: 4 Years, 9 Days, 2592.00 Seconds -> 4 Years, 39 Days, 2592.00 Seconds
+Solving timestep 054/123: 4 Years, 39 Days, 2592.00 Seconds -> 4 Years, 69 Days, 2592.00 Seconds
+Solving timestep 055/123: 4 Years, 69 Days, 2592.00 Seconds -> 4 Years, 99 Days, 2592.00 Seconds
+Solving timestep 056/123: 4 Years, 99 Days, 2592.00 Seconds -> 4 Years, 129 Days, 2592.00 Seconds
+Solving timestep 057/123: 4 Years, 129 Days, 2592.00 Seconds -> 4 Years, 159 Days, 2592.00 Seconds
+Solving timestep 058/123: 4 Years, 159 Days, 2592.00 Seconds -> 4 Years, 189 Days, 2592.00 Seconds
+Solving timestep 059/123: 4 Years, 189 Days, 2592.00 Seconds -> 4 Years, 219 Days, 2592.00 Seconds
+Solving timestep 060/123: 4 Years, 219 Days, 2592.00 Seconds -> 4 Years, 249 Days, 2592.00 Seconds
+Solving timestep 061/123: 4 Years, 249 Days, 2592.00 Seconds -> 4 Years, 279 Days, 2592.00 Seconds
+Solving timestep 062/123: 4 Years, 279 Days, 2592.00 Seconds -> 4 Years, 309 Days, 2592.00 Seconds
+Solving timestep 063/123: 4 Years, 309 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 064/123: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 3 Days, 18.90 Hours
+Solving timestep 065/123: 5 Years, 3 Days, 18.90 Hours   -> 5 Years, 33 Days, 18.90 Hours
+Solving timestep 066/123: 5 Years, 33 Days, 18.90 Hours  -> 5 Years, 63 Days, 18.90 Hours
+Solving timestep 067/123: 5 Years, 63 Days, 18.90 Hours  -> 5 Years, 93 Days, 18.90 Hours
+Solving timestep 068/123: 5 Years, 93 Days, 18.90 Hours  -> 5 Years, 123 Days, 18.90 Hours
+Solving timestep 069/123: 5 Years, 123 Days, 18.90 Hours -> 5 Years, 153 Days, 18.90 Hours
+Solving timestep 070/123: 5 Years, 153 Days, 18.90 Hours -> 5 Years, 183 Days, 18.90 Hours
+Solving timestep 071/123: 5 Years, 183 Days, 18.90 Hours -> 5 Years, 213 Days, 18.90 Hours
+Solving timestep 072/123: 5 Years, 213 Days, 18.90 Hours -> 5 Years, 243 Days, 18.90 Hours
+Solving timestep 073/123: 5 Years, 243 Days, 18.90 Hours -> 5 Years, 273 Days, 18.90 Hours
+Solving timestep 074/123: 5 Years, 273 Days, 18.90 Hours -> 5 Years, 303 Days, 18.90 Hours
+Solving timestep 075/123: 5 Years, 303 Days, 18.90 Hours -> 5 Years, 333 Days, 18.90 Hours
+Solving timestep 076/123: 5 Years, 333 Days, 18.90 Hours -> 5 Years, 363 Days, 18.90 Hours
+Solving timestep 077/123: 5 Years, 363 Days, 18.90 Hours -> 6 Years, 28 Days, 13.08 Hours
+Solving timestep 078/123: 6 Years, 28 Days, 13.08 Hours  -> 6 Years, 58 Days, 13.08 Hours
+Solving timestep 079/123: 6 Years, 58 Days, 13.08 Hours  -> 6 Years, 88 Days, 13.08 Hours
+Solving timestep 080/123: 6 Years, 88 Days, 13.08 Hours  -> 6 Years, 118 Days, 13.08 Hours
+Solving timestep 081/123: 6 Years, 118 Days, 13.08 Hours -> 6 Years, 148 Days, 13.08 Hours
+Solving timestep 082/123: 6 Years, 148 Days, 13.08 Hours -> 6 Years, 178 Days, 13.08 Hours
+Solving timestep 083/123: 6 Years, 178 Days, 13.08 Hours -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 084/123: 6 Years, 208 Days, 13.08 Hours -> 6 Years, 238 Days, 13.08 Hours
+Solving timestep 085/123: 6 Years, 238 Days, 13.08 Hours -> 6 Years, 268 Days, 13.08 Hours
+Solving timestep 086/123: 6 Years, 268 Days, 13.08 Hours -> 6 Years, 298 Days, 13.08 Hours
+Solving timestep 087/123: 6 Years, 298 Days, 13.08 Hours -> 6 Years, 328 Days, 13.08 Hours
+Solving timestep 088/123: 6 Years, 328 Days, 13.08 Hours -> 6 Years, 358 Days, 13.08 Hours
+Solving timestep 089/123: 6 Years, 358 Days, 13.08 Hours -> 7 Years, 23 Days, 7.26 Hours
+Solving timestep 090/123: 7 Years, 23 Days, 7.26 Hours   -> 7 Years, 53 Days, 7.26 Hours
+Solving timestep 091/123: 7 Years, 53 Days, 7.26 Hours   -> 7 Years, 83 Days, 7.26 Hours
+Solving timestep 092/123: 7 Years, 83 Days, 7.26 Hours   -> 7 Years, 113 Days, 7.26 Hours
+Solving timestep 093/123: 7 Years, 113 Days, 7.26 Hours  -> 7 Years, 143 Days, 7.26 Hours
+Solving timestep 094/123: 7 Years, 143 Days, 7.26 Hours  -> 7 Years, 173 Days, 7.26 Hours
+Solving timestep 095/123: 7 Years, 173 Days, 7.26 Hours  -> 7 Years, 203 Days, 7.26 Hours
+Solving timestep 096/123: 7 Years, 203 Days, 7.26 Hours  -> 7 Years, 233 Days, 7.26 Hours
+Solving timestep 097/123: 7 Years, 233 Days, 7.26 Hours  -> 7 Years, 263 Days, 7.26 Hours
+Solving timestep 098/123: 7 Years, 263 Days, 7.26 Hours  -> 7 Years, 293 Days, 7.26 Hours
+Solving timestep 099/123: 7 Years, 293 Days, 7.26 Hours  -> 7 Years, 323 Days, 7.26 Hours
+Solving timestep 100/123: 7 Years, 323 Days, 7.26 Hours  -> 7 Years, 353 Days, 7.26 Hours
+Solving timestep 101/123: 7 Years, 353 Days, 7.26 Hours  -> 8 Years, 18 Days, 1.44 Hour
+Solving timestep 102/123: 8 Years, 18 Days, 1.44 Hour    -> 8 Years, 48 Days, 1.44 Hour
+Solving timestep 103/123: 8 Years, 48 Days, 1.44 Hour    -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 104/123: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 108 Days, 1.44 Hour
+Solving timestep 105/123: 8 Years, 108 Days, 1.44 Hour   -> 8 Years, 138 Days, 1.44 Hour
+Solving timestep 106/123: 8 Years, 138 Days, 1.44 Hour   -> 8 Years, 168 Days, 1.44 Hour
+Solving timestep 107/123: 8 Years, 168 Days, 1.44 Hour   -> 8 Years, 198 Days, 1.44 Hour
+Solving timestep 108/123: 8 Years, 198 Days, 1.44 Hour   -> 8 Years, 228 Days, 1.44 Hour
+Solving timestep 109/123: 8 Years, 228 Days, 1.44 Hour   -> 8 Years, 258 Days, 1.44 Hour
+Solving timestep 110/123: 8 Years, 258 Days, 1.44 Hour   -> 8 Years, 288 Days, 1.44 Hour
+Solving timestep 111/123: 8 Years, 288 Days, 1.44 Hour   -> 8 Years, 318 Days, 1.44 Hour
+Solving timestep 112/123: 8 Years, 318 Days, 1.44 Hour   -> 8 Years, 348 Days, 1.44 Hour
+Solving timestep 113/123: 8 Years, 348 Days, 1.44 Hour   -> 9 Years, 12 Days, 19.62 Hours
+Solving timestep 114/123: 9 Years, 12 Days, 19.62 Hours  -> 9 Years, 42 Days, 19.62 Hours
+Solving timestep 115/123: 9 Years, 42 Days, 19.62 Hours  -> 9 Years, 72 Days, 19.62 Hours
+Solving timestep 116/123: 9 Years, 72 Days, 19.62 Hours  -> 9 Years, 102 Days, 19.62 Hours
+Solving timestep 117/123: 9 Years, 102 Days, 19.62 Hours -> 9 Years, 132 Days, 19.62 Hours
+Solving timestep 118/123: 9 Years, 132 Days, 19.62 Hours -> 9 Years, 162 Days, 19.62 Hours
+Solving timestep 119/123: 9 Years, 162 Days, 19.62 Hours -> 9 Years, 192 Days, 19.62 Hours
+Solving timestep 120/123: 9 Years, 192 Days, 19.62 Hours -> 9 Years, 222 Days, 19.62 Hours
+Solving timestep 121/123: 9 Years, 222 Days, 19.62 Hours -> 9 Years, 252 Days, 19.62 Hours
+Solving timestep 122/123: 9 Years, 252 Days, 19.62 Hours -> 9 Years, 282 Days, 19.62 Hours
+Solving timestep 123/123: 9 Years, 282 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 123 control steps in 2190 Seconds, 458 Milliseconds ***
+null Np 495955 m3 against baseline 496432 m3, difference 0.0961%  (36.6 min)
+null test PASSED
+
+[low salinity] dilution 35 to 1.75 from the start, full schedule
+Solving timestep 001/123:                                -> 1 Day
+Solving timestep 002/123: 1 Day                          -> 5 Days
+Solving timestep 003/123: 5 Days                         -> 15 Days
+Solving timestep 004/123: 15 Days                        -> 30 Days
+Solving timestep 005/123: 30 Days                        -> 60 Days
+Solving timestep 006/123: 60 Days                        -> 90 Days
+Solving timestep 007/123: 90 Days                        -> 120 Days
+Solving timestep 008/123: 120 Days                       -> 150 Days
+Solving timestep 009/123: 150 Days                       -> 180 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In run_lowsal (line 75)
+] 
+Solver failure after 2 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solving timestep 010/123: 180 Days                       -> 210 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In run_lowsal (line 75)
+] 
+Solver failure after 2 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solving timestep 011/123: 210 Days                       -> 240 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In run_lowsal (line 75)
+] 
+Solver failure after 4 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In run_lowsal (line 75)
+] 
+Solver failure after 2 iterations for timestep of length 15 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solving timestep 012/123: 240 Days                       -> 270 Days
+Solving timestep 013/123: 270 Days                       -> 300 Days
+Solving timestep 014/123: 300 Days                       -> 330 Days
+Solving timestep 015/123: 330 Days                       -> 360 Days
+Solving timestep 016/123: 360 Days                       -> 1 Year, 24 Days, 18.18 Hours
+Solving timestep 017/123: 1 Year, 24 Days, 18.18 Hours   -> 1 Year, 54 Days, 18.18 Hours
+Solving timestep 018/123: 1 Year, 54 Days, 18.18 Hours   -> 1 Year, 84 Days, 18.18 Hours
+Solving timestep 019/123: 1 Year, 84 Days, 18.18 Hours   -> 1 Year, 114 Days, 18.18 Hours
+Solving timestep 020/123: 1 Year, 114 Days, 18.18 Hours  -> 1 Year, 144 Days, 18.18 Hours
+Solving timestep 021/123: 1 Year, 144 Days, 18.18 Hours  -> 1 Year, 174 Days, 18.18 Hours
+Solving timestep 022/123: 1 Year, 174 Days, 18.18 Hours  -> 1 Year, 204 Days, 18.18 Hours
+Solving timestep 023/123: 1 Year, 204 Days, 18.18 Hours  -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 024/123: 1 Year, 234 Days, 18.18 Hours  -> 1 Year, 264 Days, 18.18 Hours
+Solving timestep 025/123: 1 Year, 264 Days, 18.18 Hours  -> 1 Year, 294 Days, 18.18 Hours
+Solving timestep 026/123: 1 Year, 294 Days, 18.18 Hours  -> 1 Year, 324 Days, 18.18 Hours
+Solving timestep 027/123: 1 Year, 324 Days, 18.18 Hours  -> 1 Year, 354 Days, 18.18 Hours
+Solving timestep 028/123: 1 Year, 354 Days, 18.18 Hours  -> 2 Years, 19 Days, 12.36 Hours
+Solving timestep 029/123: 2 Years, 19 Days, 12.36 Hours  -> 2 Years, 49 Days, 12.36 Hours
+Solving timestep 030/123: 2 Years, 49 Days, 12.36 Hours  -> 2 Years, 79 Days, 12.36 Hours
+Solving timestep 031/123: 2 Years, 79 Days, 12.36 Hours  -> 2 Years, 109 Days, 12.36 Hours
+Solving timestep 032/123: 2 Years, 109 Days, 12.36 Hours -> 2 Years, 139 Days, 12.36 Hours
+Solving timestep 033/123: 2 Years, 139 Days, 12.36 Hours -> 2 Years, 169 Days, 12.36 Hours
+Solving timestep 034/123: 2 Years, 169 Days, 12.36 Hours -> 2 Years, 199 Days, 12.36 Hours
+Solving timestep 035/123: 2 Years, 199 Days, 12.36 Hours -> 2 Years, 229 Days, 12.36 Hours
+Solving timestep 036/123: 2 Years, 229 Days, 12.36 Hours -> 2 Years, 259 Days, 12.36 Hours
+Solving timestep 037/123: 2 Years, 259 Days, 12.36 Hours -> 2 Years, 289 Days, 12.36 Hours
+Solving timestep 038/123: 2 Years, 289 Days, 12.36 Hours -> 2 Years, 319 Days, 12.36 Hours
+Solving timestep 039/123: 2 Years, 319 Days, 12.36 Hours -> 2 Years, 349 Days, 12.36 Hours
+Solving timestep 040/123: 2 Years, 349 Days, 12.36 Hours -> 3 Years, 14 Days, 6.54 Hours
+Solving timestep 041/123: 3 Years, 14 Days, 6.54 Hours   -> 3 Years, 44 Days, 6.54 Hours
+Solving timestep 042/123: 3 Years, 44 Days, 6.54 Hours   -> 3 Years, 74 Days, 6.54 Hours
+Solving timestep 043/123: 3 Years, 74 Days, 6.54 Hours   -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 044/123: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 134 Days, 6.54 Hours
+Solving timestep 045/123: 3 Years, 134 Days, 6.54 Hours  -> 3 Years, 164 Days, 6.54 Hours
+Solving timestep 046/123: 3 Years, 164 Days, 6.54 Hours  -> 3 Years, 194 Days, 6.54 Hours
+Solving timestep 047/123: 3 Years, 194 Days, 6.54 Hours  -> 3 Years, 224 Days, 6.54 Hours
+Solving timestep 048/123: 3 Years, 224 Days, 6.54 Hours  -> 3 Years, 254 Days, 6.54 Hours
+Solving timestep 049/123: 3 Years, 254 Days, 6.54 Hours  -> 3 Years, 284 Days, 6.54 Hours
+Solving timestep 050/123: 3 Years, 284 Days, 6.54 Hours  -> 3 Years, 314 Days, 6.54 Hours
+Solving timestep 051/123: 3 Years, 314 Days, 6.54 Hours  -> 3 Years, 344 Days, 6.54 Hours
+Solving timestep 052/123: 3 Years, 344 Days, 6.54 Hours  -> 4 Years, 9 Days, 2592.00 Seconds
+Solving timestep 053/123: 4 Years, 9 Days, 2592.00 Seconds -> 4 Years, 39 Days, 2592.00 Seconds
+Solving timestep 054/123: 4 Years, 39 Days, 2592.00 Seconds -> 4 Years, 69 Days, 2592.00 Seconds
+Solving timestep 055/123: 4 Years, 69 Days, 2592.00 Seconds -> 4 Years, 99 Days, 2592.00 Seconds
+Solving timestep 056/123: 4 Years, 99 Days, 2592.00 Seconds -> 4 Years, 129 Days, 2592.00 Seconds
+Solving timestep 057/123: 4 Years, 129 Days, 2592.00 Seconds -> 4 Years, 159 Days, 2592.00 Seconds
+Solving timestep 058/123: 4 Years, 159 Days, 2592.00 Seconds -> 4 Years, 189 Days, 2592.00 Seconds
+Solving timestep 059/123: 4 Years, 189 Days, 2592.00 Seconds -> 4 Years, 219 Days, 2592.00 Seconds
+Solving timestep 060/123: 4 Years, 219 Days, 2592.00 Seconds -> 4 Years, 249 Days, 2592.00 Seconds
+Solving timestep 061/123: 4 Years, 249 Days, 2592.00 Seconds -> 4 Years, 279 Days, 2592.00 Seconds
+Solving timestep 062/123: 4 Years, 279 Days, 2592.00 Seconds -> 4 Years, 309 Days, 2592.00 Seconds
+Solving timestep 063/123: 4 Years, 309 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 064/123: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 3 Days, 18.90 Hours
+Solving timestep 065/123: 5 Years, 3 Days, 18.90 Hours   -> 5 Years, 33 Days, 18.90 Hours
+Solving timestep 066/123: 5 Years, 33 Days, 18.90 Hours  -> 5 Years, 63 Days, 18.90 Hours
+Solving timestep 067/123: 5 Years, 63 Days, 18.90 Hours  -> 5 Years, 93 Days, 18.90 Hours
+Solving timestep 068/123: 5 Years, 93 Days, 18.90 Hours  -> 5 Years, 123 Days, 18.90 Hours
+Solving timestep 069/123: 5 Years, 123 Days, 18.90 Hours -> 5 Years, 153 Days, 18.90 Hours
+Solving timestep 070/123: 5 Years, 153 Days, 18.90 Hours -> 5 Years, 183 Days, 18.90 Hours
+Solving timestep 071/123: 5 Years, 183 Days, 18.90 Hours -> 5 Years, 213 Days, 18.90 Hours
+Solving timestep 072/123: 5 Years, 213 Days, 18.90 Hours -> 5 Years, 243 Days, 18.90 Hours
+Solving timestep 073/123: 5 Years, 243 Days, 18.90 Hours -> 5 Years, 273 Days, 18.90 Hours
+Solving timestep 074/123: 5 Years, 273 Days, 18.90 Hours -> 5 Years, 303 Days, 18.90 Hours
+Solving timestep 075/123: 5 Years, 303 Days, 18.90 Hours -> 5 Years, 333 Days, 18.90 Hours
+Solving timestep 076/123: 5 Years, 333 Days, 18.90 Hours -> 5 Years, 363 Days, 18.90 Hours
+Solving timestep 077/123: 5 Years, 363 Days, 18.90 Hours -> 6 Years, 28 Days, 13.08 Hours
+Solving timestep 078/123: 6 Years, 28 Days, 13.08 Hours  -> 6 Years, 58 Days, 13.08 Hours
+Solving timestep 079/123: 6 Years, 58 Days, 13.08 Hours  -> 6 Years, 88 Days, 13.08 Hours
+Solving timestep 080/123: 6 Years, 88 Days, 13.08 Hours  -> 6 Years, 118 Days, 13.08 Hours
+Solving timestep 081/123: 6 Years, 118 Days, 13.08 Hours -> 6 Years, 148 Days, 13.08 Hours
+Solving timestep 082/123: 6 Years, 148 Days, 13.08 Hours -> 6 Years, 178 Days, 13.08 Hours
+Solving timestep 083/123: 6 Years, 178 Days, 13.08 Hours -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 084/123: 6 Years, 208 Days, 13.08 Hours -> 6 Years, 238 Days, 13.08 Hours
+Solving timestep 085/123: 6 Years, 238 Days, 13.08 Hours -> 6 Years, 268 Days, 13.08 Hours
+Solving timestep 086/123: 6 Years, 268 Days, 13.08 Hours -> 6 Years, 298 Days, 13.08 Hours
+Solving timestep 087/123: 6 Years, 298 Days, 13.08 Hours -> 6 Years, 328 Days, 13.08 Hours
+Solving timestep 088/123: 6 Years, 328 Days, 13.08 Hours -> 6 Years, 358 Days, 13.08 Hours
+Solving timestep 089/123: 6 Years, 358 Days, 13.08 Hours -> 7 Years, 23 Days, 7.26 Hours
+Solving timestep 090/123: 7 Years, 23 Days, 7.26 Hours   -> 7 Years, 53 Days, 7.26 Hours
+Solving timestep 091/123: 7 Years, 53 Days, 7.26 Hours   -> 7 Years, 83 Days, 7.26 Hours
+Solving timestep 092/123: 7 Years, 83 Days, 7.26 Hours   -> 7 Years, 113 Days, 7.26 Hours
+Solving timestep 093/123: 7 Years, 113 Days, 7.26 Hours  -> 7 Years, 143 Days, 7.26 Hours
+Solving timestep 094/123: 7 Years, 143 Days, 7.26 Hours  -> 7 Years, 173 Days, 7.26 Hours
+Solving timestep 095/123: 7 Years, 173 Days, 7.26 Hours  -> 7 Years, 203 Days, 7.26 Hours
+Solving timestep 096/123: 7 Years, 203 Days, 7.26 Hours  -> 7 Years, 233 Days, 7.26 Hours
+Solving timestep 097/123: 7 Years, 233 Days, 7.26 Hours  -> 7 Years, 263 Days, 7.26 Hours
+Solving timestep 098/123: 7 Years, 263 Days, 7.26 Hours  -> 7 Years, 293 Days, 7.26 Hours
+Solving timestep 099/123: 7 Years, 293 Days, 7.26 Hours  -> 7 Years, 323 Days, 7.26 Hours
+Solving timestep 100/123: 7 Years, 323 Days, 7.26 Hours  -> 7 Years, 353 Days, 7.26 Hours
+Solving timestep 101/123: 7 Years, 353 Days, 7.26 Hours  -> 8 Years, 18 Days, 1.44 Hour
+Solving timestep 102/123: 8 Years, 18 Days, 1.44 Hour    -> 8 Years, 48 Days, 1.44 Hour
+Solving timestep 103/123: 8 Years, 48 Days, 1.44 Hour    -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 104/123: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 108 Days, 1.44 Hour
+Solving timestep 105/123: 8 Years, 108 Days, 1.44 Hour   -> 8 Years, 138 Days, 1.44 Hour
+Solving timestep 106/123: 8 Years, 138 Days, 1.44 Hour   -> 8 Years, 168 Days, 1.44 Hour
+Solving timestep 107/123: 8 Years, 168 Days, 1.44 Hour   -> 8 Years, 198 Days, 1.44 Hour
+Solving timestep 108/123: 8 Years, 198 Days, 1.44 Hour   -> 8 Years, 228 Days, 1.44 Hour
+Solving timestep 109/123: 8 Years, 228 Days, 1.44 Hour   -> 8 Years, 258 Days, 1.44 Hour
+Solving timestep 110/123: 8 Years, 258 Days, 1.44 Hour   -> 8 Years, 288 Days, 1.44 Hour
+Solving timestep 111/123: 8 Years, 288 Days, 1.44 Hour   -> 8 Years, 318 Days, 1.44 Hour
+Solving timestep 112/123: 8 Years, 318 Days, 1.44 Hour   -> 8 Years, 348 Days, 1.44 Hour
+Solving timestep 113/123: 8 Years, 348 Days, 1.44 Hour   -> 9 Years, 12 Days, 19.62 Hours
+Solving timestep 114/123: 9 Years, 12 Days, 19.62 Hours  -> 9 Years, 42 Days, 19.62 Hours
+Solving timestep 115/123: 9 Years, 42 Days, 19.62 Hours  -> 9 Years, 72 Days, 19.62 Hours
+Solving timestep 116/123: 9 Years, 72 Days, 19.62 Hours  -> 9 Years, 102 Days, 19.62 Hours
+Solving timestep 117/123: 9 Years, 102 Days, 19.62 Hours -> 9 Years, 132 Days, 19.62 Hours
+Solving timestep 118/123: 9 Years, 132 Days, 19.62 Hours -> 9 Years, 162 Days, 19.62 Hours
+Solving timestep 119/123: 9 Years, 162 Days, 19.62 Hours -> 9 Years, 192 Days, 19.62 Hours
+Solving timestep 120/123: 9 Years, 192 Days, 19.62 Hours -> 9 Years, 222 Days, 19.62 Hours
+Solving timestep 121/123: 9 Years, 222 Days, 19.62 Hours -> 9 Years, 252 Days, 19.62 Hours
+Solving timestep 122/123: 9 Years, 252 Days, 19.62 Hours -> 9 Years, 282 Days, 19.62 Hours
+Solving timestep 123/123: 9 Years, 282 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 123 control steps in 2363 Seconds, 32 Milliseconds ***
+low salinity Np 525878 m3  (39.4 min)
+
+=== LOW SALINITY RESULT, FULL RESOLUTION, AGAINST THE NULL ===
+incremental oil 29923 m3 (3.50% of OOIP), RF 0.6151 against 0.5801
+NPV 178.4 against 169.9 MUSD: delta +8.551 MUSD (premium 1.83 MUSD)
+cost per incremental barrel: 9.73 USD/bbl
+total wall time 76.0 min
+Saved: results/res_lowsal.mat

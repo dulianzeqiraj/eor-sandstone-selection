@@ -1,0 +1,130 @@
+
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+=== 1. CHEMICAL FIELDS THE DECK GENERATES ===
+  muWMult
+  dps
+  rrf
+  rhoR
+  adsInx
+  adsMax
+  ads
+  mixPar
+  cpmax
+  plyshearMult
+  ift
+  miscfact
+  muWSft
+  surfads
+  adsInxSft
+  rhoRSft
+  dps: per region [0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05], region one value 0.05 adopted
+  rrf: per region [1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3], region one value 1.3 adopted
+  rhoR: per region [2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600], region one value 2600 adopted
+  adsInx: per region [2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2], region one value 2 adopted
+  adsMax: per region [2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05], region one value 2.5e-05 adopted
+  rhoRSft: per region [2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650], region one value 2650 adopted
+  adsInxSft: per region [1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1], region one value 1 adopted
+muWSft renormalized by 1.639 so the zero surfactant multiplier is one
+plyshearMult dropped: no shear, matching the polymer line
+16 chemical fields merged onto the Egg fluid
+model built: GenericSurfactantPolymerModel (water-oil)
+=== running the three converging steps ===
+Solving timestep 1/3:         -> 3 Days, 18 Hours
+Solving timestep 2/3: 3 Days, 18 Hours -> 7 Days, 12 Hours
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp_nan (line 29)
+] 
+Solver failure after 1 iterations for timestep of length 3 Days, 18 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Solving timestep 3/3: 7 Days, 12 Hours -> 15 Days
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp_nan (line 29)
+] 
+Solver failure after 2 iterations for timestep of length 7 Days, 12 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp_nan (line 29)
+] 
+Solver failure after 2 iterations for timestep of length 3 Days, 18 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+*** Simulation complete. Solved 3 control steps in 164 Seconds, 9 Milliseconds ***
+state after step 3: cp in [0, 2.94], cs in [0, 19.5]
+
+=== battery on the converged state, VALUES AND JACOBIANS ===
+  CapillaryNumber                values bad 0      jacobian bad 0       
+  RelativePermeability           values bad 0      jacobian bad 0       
+  Viscosity                      values bad 0      jacobian bad 0       
+  PolymerAdsorption              values bad 0      jacobian bad 0       
+  SurfactantAdsorption           values bad 0      jacobian bad 0       
+  SurfactantViscMultiplier       values bad 0      jacobian bad 0       
+  PolymerEffViscMult             values bad 0      jacobian bad 0       
+  Mobility                       values bad 0      jacobian bad 0       
+  PhasePressures                 values bad 0      jacobian bad 0       
+  Density                        values bad 0      jacobian bad 0       
+  ShrinkageFactors               values bad 0      jacobian bad 0       
+  PhaseFlux                      values bad 0      jacobian bad 0       
+  ComponentTotalFlux             values bad 0      jacobian bad 0       
+
+=== linearized equations of the next step, wells included ===
+  eq water         : values bad 0     jacobian bad 0
+  eq oil           : values bad 0     jacobian bad 0
+  eq polymer       : values bad 0     jacobian bad 0
+  eq surfactant    : values bad 0     jacobian bad 0
+  eq waterWells    : values bad 0     jacobian bad 0
+  eq oilWells      : values bad 0     jacobian bad 0
+  eq closureWells  : values bad 0     jacobian bad 0
+
+done; the lines marked <<<<<< name the defect and its variable block

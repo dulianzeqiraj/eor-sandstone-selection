@@ -1,0 +1,16 @@
+# MRST is downloaded separately from SINTEF (about 1 GB, its own licence)
+code/MRST-2026a/
+MRST-2026a/
+
+# figures redrawn by make_figures, which the release carries in figures/
+code/figures/
+
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp

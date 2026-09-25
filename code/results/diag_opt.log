@@ -1,0 +1,432 @@
+
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+=== BASELINE BY FLOW DIAGNOSTICS ===
+8 injectors, total rate fixed at 636 m3/day
+Solving timestep 01/35:                                -> 3 Days, 18 Hours
+Solving timestep 02/35: 3 Days, 18 Hours               -> 7 Days, 12 Hours
+Solving timestep 03/35: 7 Days, 12 Hours               -> 15 Days
+Solving timestep 04/35: 15 Days                        -> 30 Days
+Solving timestep 05/35: 30 Days                        -> 60 Days
+Solving timestep 06/35: 60 Days                        -> 120 Days
+Solving timestep 07/35: 120 Days                       -> 240 Days
+Solving timestep 08/35: 240 Days                       -> 360 Days
+Solving timestep 09/35: 360 Days                       -> 1 Year, 114 Days, 18.18 Hours
+Solver did not converge in 25 iterations for timestep of length 120 Days. Cutting timestep.
+Solving timestep 10/35: 1 Year, 114 Days, 18.18 Hours  -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 11/35: 1 Year, 234 Days, 18.18 Hours  -> 1 Year, 354 Days, 18.18 Hours
+Solving timestep 12/35: 1 Year, 354 Days, 18.18 Hours  -> 2 Years, 109 Days, 12.36 Hours
+Solving timestep 13/35: 2 Years, 109 Days, 12.36 Hours -> 2 Years, 229 Days, 12.36 Hours
+Solving timestep 14/35: 2 Years, 229 Days, 12.36 Hours -> 2 Years, 349 Days, 12.36 Hours
+Solving timestep 15/35: 2 Years, 349 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 16/35: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 224 Days, 6.54 Hours
+Solving timestep 17/35: 3 Years, 224 Days, 6.54 Hours  -> 3 Years, 344 Days, 6.54 Hours
+Solving timestep 18/35: 3 Years, 344 Days, 6.54 Hours  -> 4 Years, 99 Days, 2592.00 Seconds
+Solving timestep 19/35: 4 Years, 99 Days, 2592.00 Seconds -> 4 Years, 219 Days, 2592.00 Seconds
+Solving timestep 20/35: 4 Years, 219 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 21/35: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 93 Days, 18.90 Hours
+Solving timestep 22/35: 5 Years, 93 Days, 18.90 Hours  -> 5 Years, 213 Days, 18.90 Hours
+Solving timestep 23/35: 5 Years, 213 Days, 18.90 Hours -> 5 Years, 333 Days, 18.90 Hours
+Solving timestep 24/35: 5 Years, 333 Days, 18.90 Hours -> 6 Years, 88 Days, 13.08 Hours
+Solving timestep 25/35: 6 Years, 88 Days, 13.08 Hours  -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 26/35: 6 Years, 208 Days, 13.08 Hours -> 6 Years, 328 Days, 13.08 Hours
+Solving timestep 27/35: 6 Years, 328 Days, 13.08 Hours -> 7 Years, 83 Days, 7.26 Hours
+Solving timestep 28/35: 7 Years, 83 Days, 7.26 Hours   -> 7 Years, 203 Days, 7.26 Hours
+Solving timestep 29/35: 7 Years, 203 Days, 7.26 Hours  -> 7 Years, 323 Days, 7.26 Hours
+Solving timestep 30/35: 7 Years, 323 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 31/35: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 198 Days, 1.44 Hour
+Solving timestep 32/35: 8 Years, 198 Days, 1.44 Hour   -> 8 Years, 318 Days, 1.44 Hour
+Solving timestep 33/35: 8 Years, 318 Days, 1.44 Hour   -> 9 Years, 72 Days, 19.62 Hours
+Solving timestep 34/35: 9 Years, 72 Days, 19.62 Hours  -> 9 Years, 192 Days, 19.62 Hours
+Solving timestep 35/35: 9 Years, 192 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 35 control steps in 368 Seconds, 688 Milliseconds ***
+[round 1] coarse Np 490799 m3  (6.2 min)
+          efficiency per injector: 0.021 0.029 0.020 0.029 0.029 0.036 0.031 0.029
+          next allocation, m3/day:  68.5 81.7 68.0 81.7 81.7 90.3 83.5 80.6
+Solving timestep 01/35:                                -> 3 Days, 18 Hours
+Solving timestep 02/35: 3 Days, 18 Hours               -> 7 Days, 12 Hours
+Solving timestep 03/35: 7 Days, 12 Hours               -> 15 Days
+Solving timestep 04/35: 15 Days                        -> 30 Days
+Solving timestep 05/35: 30 Days                        -> 60 Days
+Solving timestep 06/35: 60 Days                        -> 120 Days
+Solving timestep 07/35: 120 Days                       -> 240 Days
+Solving timestep 08/35: 240 Days                       -> 360 Days
+Solving timestep 09/35: 360 Days                       -> 1 Year, 114 Days, 18.18 Hours
+Solving timestep 10/35: 1 Year, 114 Days, 18.18 Hours  -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 11/35: 1 Year, 234 Days, 18.18 Hours  -> 1 Year, 354 Days, 18.18 Hours
+Solving timestep 12/35: 1 Year, 354 Days, 18.18 Hours  -> 2 Years, 109 Days, 12.36 Hours
+Solving timestep 13/35: 2 Years, 109 Days, 12.36 Hours -> 2 Years, 229 Days, 12.36 Hours
+Solving timestep 14/35: 2 Years, 229 Days, 12.36 Hours -> 2 Years, 349 Days, 12.36 Hours
+Solving timestep 15/35: 2 Years, 349 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 16/35: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 224 Days, 6.54 Hours
+Solving timestep 17/35: 3 Years, 224 Days, 6.54 Hours  -> 3 Years, 344 Days, 6.54 Hours
+Solving timestep 18/35: 3 Years, 344 Days, 6.54 Hours  -> 4 Years, 99 Days, 2592.00 Seconds
+Solving timestep 19/35: 4 Years, 99 Days, 2592.00 Seconds -> 4 Years, 219 Days, 2592.00 Seconds
+Solving timestep 20/35: 4 Years, 219 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 21/35: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 93 Days, 18.90 Hours
+Solving timestep 22/35: 5 Years, 93 Days, 18.90 Hours  -> 5 Years, 213 Days, 18.90 Hours
+Solving timestep 23/35: 5 Years, 213 Days, 18.90 Hours -> 5 Years, 333 Days, 18.90 Hours
+Solving timestep 24/35: 5 Years, 333 Days, 18.90 Hours -> 6 Years, 88 Days, 13.08 Hours
+Solving timestep 25/35: 6 Years, 88 Days, 13.08 Hours  -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 26/35: 6 Years, 208 Days, 13.08 Hours -> 6 Years, 328 Days, 13.08 Hours
+Solving timestep 27/35: 6 Years, 328 Days, 13.08 Hours -> 7 Years, 83 Days, 7.26 Hours
+Solving timestep 28/35: 7 Years, 83 Days, 7.26 Hours   -> 7 Years, 203 Days, 7.26 Hours
+Solving timestep 29/35: 7 Years, 203 Days, 7.26 Hours  -> 7 Years, 323 Days, 7.26 Hours
+Solving timestep 30/35: 7 Years, 323 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 31/35: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 198 Days, 1.44 Hour
+Solving timestep 32/35: 8 Years, 198 Days, 1.44 Hour   -> 8 Years, 318 Days, 1.44 Hour
+Solving timestep 33/35: 8 Years, 318 Days, 1.44 Hour   -> 9 Years, 72 Days, 19.62 Hours
+Solving timestep 34/35: 9 Years, 72 Days, 19.62 Hours  -> 9 Years, 192 Days, 19.62 Hours
+Solving timestep 35/35: 9 Years, 192 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 35 control steps in 265 Seconds, 169 Milliseconds ***
+[round 2] coarse Np 493482 m3  (4.4 min)
+          efficiency per injector: 0.024 0.029 0.023 0.029 0.029 0.033 0.030 0.028
+          next allocation, m3/day:  63.1 82.5 61.9 82.5 82.5 97.2 85.7 80.7
+Solving timestep 01/35:                                -> 3 Days, 18 Hours
+Solving timestep 02/35: 3 Days, 18 Hours               -> 7 Days, 12 Hours
+Solving timestep 03/35: 7 Days, 12 Hours               -> 15 Days
+Solving timestep 04/35: 15 Days                        -> 30 Days
+Solving timestep 05/35: 30 Days                        -> 60 Days
+Solving timestep 06/35: 60 Days                        -> 120 Days
+Solving timestep 07/35: 120 Days                       -> 240 Days
+Solving timestep 08/35: 240 Days                       -> 360 Days
+Solving timestep 09/35: 360 Days                       -> 1 Year, 114 Days, 18.18 Hours
+Solving timestep 10/35: 1 Year, 114 Days, 18.18 Hours  -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 11/35: 1 Year, 234 Days, 18.18 Hours  -> 1 Year, 354 Days, 18.18 Hours
+Solving timestep 12/35: 1 Year, 354 Days, 18.18 Hours  -> 2 Years, 109 Days, 12.36 Hours
+Solving timestep 13/35: 2 Years, 109 Days, 12.36 Hours -> 2 Years, 229 Days, 12.36 Hours
+Solving timestep 14/35: 2 Years, 229 Days, 12.36 Hours -> 2 Years, 349 Days, 12.36 Hours
+Solving timestep 15/35: 2 Years, 349 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 16/35: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 224 Days, 6.54 Hours
+Solving timestep 17/35: 3 Years, 224 Days, 6.54 Hours  -> 3 Years, 344 Days, 6.54 Hours
+Solving timestep 18/35: 3 Years, 344 Days, 6.54 Hours  -> 4 Years, 99 Days, 2592.00 Seconds
+Solving timestep 19/35: 4 Years, 99 Days, 2592.00 Seconds -> 4 Years, 219 Days, 2592.00 Seconds
+Solving timestep 20/35: 4 Years, 219 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 21/35: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 93 Days, 18.90 Hours
+Solving timestep 22/35: 5 Years, 93 Days, 18.90 Hours  -> 5 Years, 213 Days, 18.90 Hours
+Solving timestep 23/35: 5 Years, 213 Days, 18.90 Hours -> 5 Years, 333 Days, 18.90 Hours
+Solving timestep 24/35: 5 Years, 333 Days, 18.90 Hours -> 6 Years, 88 Days, 13.08 Hours
+Solving timestep 25/35: 6 Years, 88 Days, 13.08 Hours  -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 26/35: 6 Years, 208 Days, 13.08 Hours -> 6 Years, 328 Days, 13.08 Hours
+Solving timestep 27/35: 6 Years, 328 Days, 13.08 Hours -> 7 Years, 83 Days, 7.26 Hours
+Solving timestep 28/35: 7 Years, 83 Days, 7.26 Hours   -> 7 Years, 203 Days, 7.26 Hours
+Solving timestep 29/35: 7 Years, 203 Days, 7.26 Hours  -> 7 Years, 323 Days, 7.26 Hours
+Solving timestep 30/35: 7 Years, 323 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 31/35: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 198 Days, 1.44 Hour
+Solving timestep 32/35: 8 Years, 198 Days, 1.44 Hour   -> 8 Years, 318 Days, 1.44 Hour
+Solving timestep 33/35: 8 Years, 318 Days, 1.44 Hour   -> 9 Years, 72 Days, 19.62 Hours
+Solving timestep 34/35: 9 Years, 72 Days, 19.62 Hours  -> 9 Years, 192 Days, 19.62 Hours
+Solving timestep 35/35: 9 Years, 192 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 35 control steps in 288 Seconds, 576 Milliseconds ***
+[round 3] coarse Np 493429 m3  (4.8 min)
+          efficiency per injector: 0.026 0.028 0.026 0.028 0.028 0.031 0.029 0.028
+          next allocation, m3/day:  60.5 82.4 59.0 82.4 82.4 102.4 86.8 80.2
+Solving timestep 01/35:                                -> 3 Days, 18 Hours
+Solving timestep 02/35: 3 Days, 18 Hours               -> 7 Days, 12 Hours
+Solving timestep 03/35: 7 Days, 12 Hours               -> 15 Days
+Solving timestep 04/35: 15 Days                        -> 30 Days
+Solving timestep 05/35: 30 Days                        -> 60 Days
+Solving timestep 06/35: 60 Days                        -> 120 Days
+Solving timestep 07/35: 120 Days                       -> 240 Days
+Solving timestep 08/35: 240 Days                       -> 360 Days
+Solving timestep 09/35: 360 Days                       -> 1 Year, 114 Days, 18.18 Hours
+Solving timestep 10/35: 1 Year, 114 Days, 18.18 Hours  -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 11/35: 1 Year, 234 Days, 18.18 Hours  -> 1 Year, 354 Days, 18.18 Hours
+Solving timestep 12/35: 1 Year, 354 Days, 18.18 Hours  -> 2 Years, 109 Days, 12.36 Hours
+Solving timestep 13/35: 2 Years, 109 Days, 12.36 Hours -> 2 Years, 229 Days, 12.36 Hours
+Solving timestep 14/35: 2 Years, 229 Days, 12.36 Hours -> 2 Years, 349 Days, 12.36 Hours
+Solving timestep 15/35: 2 Years, 349 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 16/35: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 224 Days, 6.54 Hours
+Solving timestep 17/35: 3 Years, 224 Days, 6.54 Hours  -> 3 Years, 344 Days, 6.54 Hours
+Solving timestep 18/35: 3 Years, 344 Days, 6.54 Hours  -> 4 Years, 99 Days, 2592.00 Seconds
+Solving timestep 19/35: 4 Years, 99 Days, 2592.00 Seconds -> 4 Years, 219 Days, 2592.00 Seconds
+Solving timestep 20/35: 4 Years, 219 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 21/35: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 93 Days, 18.90 Hours
+Solving timestep 22/35: 5 Years, 93 Days, 18.90 Hours  -> 5 Years, 213 Days, 18.90 Hours
+Solving timestep 23/35: 5 Years, 213 Days, 18.90 Hours -> 5 Years, 333 Days, 18.90 Hours
+Solving timestep 24/35: 5 Years, 333 Days, 18.90 Hours -> 6 Years, 88 Days, 13.08 Hours
+Solving timestep 25/35: 6 Years, 88 Days, 13.08 Hours  -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 26/35: 6 Years, 208 Days, 13.08 Hours -> 6 Years, 328 Days, 13.08 Hours
+Solving timestep 27/35: 6 Years, 328 Days, 13.08 Hours -> 7 Years, 83 Days, 7.26 Hours
+Solving timestep 28/35: 7 Years, 83 Days, 7.26 Hours   -> 7 Years, 203 Days, 7.26 Hours
+Solving timestep 29/35: 7 Years, 203 Days, 7.26 Hours  -> 7 Years, 323 Days, 7.26 Hours
+Solving timestep 30/35: 7 Years, 323 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 31/35: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 198 Days, 1.44 Hour
+Solving timestep 32/35: 8 Years, 198 Days, 1.44 Hour   -> 8 Years, 318 Days, 1.44 Hour
+Solving timestep 33/35: 8 Years, 318 Days, 1.44 Hour   -> 9 Years, 72 Days, 19.62 Hours
+Solving timestep 34/35: 9 Years, 72 Days, 19.62 Hours  -> 9 Years, 192 Days, 19.62 Hours
+Solving timestep 35/35: 9 Years, 192 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 35 control steps in 245 Seconds, 568 Milliseconds ***
+[round 4] coarse Np 493454 m3  (4.1 min)
+search done in 19.5 min; verifying at full resolution
+Solving timestep 001/123:                                -> 1 Day
+Solving timestep 002/123: 1 Day                          -> 5 Days
+Solving timestep 003/123: 5 Days                         -> 15 Days
+Solving timestep 004/123: 15 Days                        -> 30 Days
+Solving timestep 005/123: 30 Days                        -> 60 Days
+Solving timestep 006/123: 60 Days                        -> 90 Days
+Solving timestep 007/123: 90 Days                        -> 120 Days
+Solving timestep 008/123: 120 Days                       -> 150 Days
+Solving timestep 009/123: 150 Days                       -> 180 Days
+Solving timestep 010/123: 180 Days                       -> 210 Days
+Solving timestep 011/123: 210 Days                       -> 240 Days
+Solving timestep 012/123: 240 Days                       -> 270 Days
+Solving timestep 013/123: 270 Days                       -> 300 Days
+Solving timestep 014/123: 300 Days                       -> 330 Days
+Solving timestep 015/123: 330 Days                       -> 360 Days
+Solving timestep 016/123: 360 Days                       -> 1 Year, 24 Days, 18.18 Hours
+Solving timestep 017/123: 1 Year, 24 Days, 18.18 Hours   -> 1 Year, 54 Days, 18.18 Hours
+Solving timestep 018/123: 1 Year, 54 Days, 18.18 Hours   -> 1 Year, 84 Days, 18.18 Hours
+Solving timestep 019/123: 1 Year, 84 Days, 18.18 Hours   -> 1 Year, 114 Days, 18.18 Hours
+Solving timestep 020/123: 1 Year, 114 Days, 18.18 Hours  -> 1 Year, 144 Days, 18.18 Hours
+Solving timestep 021/123: 1 Year, 144 Days, 18.18 Hours  -> 1 Year, 174 Days, 18.18 Hours
+Solving timestep 022/123: 1 Year, 174 Days, 18.18 Hours  -> 1 Year, 204 Days, 18.18 Hours
+Solving timestep 023/123: 1 Year, 204 Days, 18.18 Hours  -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 024/123: 1 Year, 234 Days, 18.18 Hours  -> 1 Year, 264 Days, 18.18 Hours
+Solving timestep 025/123: 1 Year, 264 Days, 18.18 Hours  -> 1 Year, 294 Days, 18.18 Hours
+Solving timestep 026/123: 1 Year, 294 Days, 18.18 Hours  -> 1 Year, 324 Days, 18.18 Hours
+Solving timestep 027/123: 1 Year, 324 Days, 18.18 Hours  -> 1 Year, 354 Days, 18.18 Hours
+Solving timestep 028/123: 1 Year, 354 Days, 18.18 Hours  -> 2 Years, 19 Days, 12.36 Hours
+Solving timestep 029/123: 2 Years, 19 Days, 12.36 Hours  -> 2 Years, 49 Days, 12.36 Hours
+Solving timestep 030/123: 2 Years, 49 Days, 12.36 Hours  -> 2 Years, 79 Days, 12.36 Hours
+Solving timestep 031/123: 2 Years, 79 Days, 12.36 Hours  -> 2 Years, 109 Days, 12.36 Hours
+Solving timestep 032/123: 2 Years, 109 Days, 12.36 Hours -> 2 Years, 139 Days, 12.36 Hours
+Solving timestep 033/123: 2 Years, 139 Days, 12.36 Hours -> 2 Years, 169 Days, 12.36 Hours
+Solving timestep 034/123: 2 Years, 169 Days, 12.36 Hours -> 2 Years, 199 Days, 12.36 Hours
+Solving timestep 035/123: 2 Years, 199 Days, 12.36 Hours -> 2 Years, 229 Days, 12.36 Hours
+Solving timestep 036/123: 2 Years, 229 Days, 12.36 Hours -> 2 Years, 259 Days, 12.36 Hours
+Solving timestep 037/123: 2 Years, 259 Days, 12.36 Hours -> 2 Years, 289 Days, 12.36 Hours
+Solving timestep 038/123: 2 Years, 289 Days, 12.36 Hours -> 2 Years, 319 Days, 12.36 Hours
+Solving timestep 039/123: 2 Years, 319 Days, 12.36 Hours -> 2 Years, 349 Days, 12.36 Hours
+Solving timestep 040/123: 2 Years, 349 Days, 12.36 Hours -> 3 Years, 14 Days, 6.54 Hours
+Solving timestep 041/123: 3 Years, 14 Days, 6.54 Hours   -> 3 Years, 44 Days, 6.54 Hours
+Solving timestep 042/123: 3 Years, 44 Days, 6.54 Hours   -> 3 Years, 74 Days, 6.54 Hours
+Solving timestep 043/123: 3 Years, 74 Days, 6.54 Hours   -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 044/123: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 134 Days, 6.54 Hours
+Solving timestep 045/123: 3 Years, 134 Days, 6.54 Hours  -> 3 Years, 164 Days, 6.54 Hours
+Solving timestep 046/123: 3 Years, 164 Days, 6.54 Hours  -> 3 Years, 194 Days, 6.54 Hours
+Solving timestep 047/123: 3 Years, 194 Days, 6.54 Hours  -> 3 Years, 224 Days, 6.54 Hours
+Solving timestep 048/123: 3 Years, 224 Days, 6.54 Hours  -> 3 Years, 254 Days, 6.54 Hours
+Solving timestep 049/123: 3 Years, 254 Days, 6.54 Hours  -> 3 Years, 284 Days, 6.54 Hours
+Solving timestep 050/123: 3 Years, 284 Days, 6.54 Hours  -> 3 Years, 314 Days, 6.54 Hours
+Solving timestep 051/123: 3 Years, 314 Days, 6.54 Hours  -> 3 Years, 344 Days, 6.54 Hours
+Solving timestep 052/123: 3 Years, 344 Days, 6.54 Hours  -> 4 Years, 9 Days, 2592.00 Seconds
+Solving timestep 053/123: 4 Years, 9 Days, 2592.00 Seconds -> 4 Years, 39 Days, 2592.00 Seconds
+Solving timestep 054/123: 4 Years, 39 Days, 2592.00 Seconds -> 4 Years, 69 Days, 2592.00 Seconds
+Solving timestep 055/123: 4 Years, 69 Days, 2592.00 Seconds -> 4 Years, 99 Days, 2592.00 Seconds
+Solving timestep 056/123: 4 Years, 99 Days, 2592.00 Seconds -> 4 Years, 129 Days, 2592.00 Seconds
+Solving timestep 057/123: 4 Years, 129 Days, 2592.00 Seconds -> 4 Years, 159 Days, 2592.00 Seconds
+Solving timestep 058/123: 4 Years, 159 Days, 2592.00 Seconds -> 4 Years, 189 Days, 2592.00 Seconds
+Solving timestep 059/123: 4 Years, 189 Days, 2592.00 Seconds -> 4 Years, 219 Days, 2592.00 Seconds
+Solving timestep 060/123: 4 Years, 219 Days, 2592.00 Seconds -> 4 Years, 249 Days, 2592.00 Seconds
+Solving timestep 061/123: 4 Years, 249 Days, 2592.00 Seconds -> 4 Years, 279 Days, 2592.00 Seconds
+Solving timestep 062/123: 4 Years, 279 Days, 2592.00 Seconds -> 4 Years, 309 Days, 2592.00 Seconds
+Solving timestep 063/123: 4 Years, 309 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 064/123: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 3 Days, 18.90 Hours
+Solving timestep 065/123: 5 Years, 3 Days, 18.90 Hours   -> 5 Years, 33 Days, 18.90 Hours
+Solving timestep 066/123: 5 Years, 33 Days, 18.90 Hours  -> 5 Years, 63 Days, 18.90 Hours
+Solving timestep 067/123: 5 Years, 63 Days, 18.90 Hours  -> 5 Years, 93 Days, 18.90 Hours
+Solving timestep 068/123: 5 Years, 93 Days, 18.90 Hours  -> 5 Years, 123 Days, 18.90 Hours
+Solving timestep 069/123: 5 Years, 123 Days, 18.90 Hours -> 5 Years, 153 Days, 18.90 Hours
+Solving timestep 070/123: 5 Years, 153 Days, 18.90 Hours -> 5 Years, 183 Days, 18.90 Hours
+Solving timestep 071/123: 5 Years, 183 Days, 18.90 Hours -> 5 Years, 213 Days, 18.90 Hours
+Solving timestep 072/123: 5 Years, 213 Days, 18.90 Hours -> 5 Years, 243 Days, 18.90 Hours
+Solving timestep 073/123: 5 Years, 243 Days, 18.90 Hours -> 5 Years, 273 Days, 18.90 Hours
+Solving timestep 074/123: 5 Years, 273 Days, 18.90 Hours -> 5 Years, 303 Days, 18.90 Hours
+Solving timestep 075/123: 5 Years, 303 Days, 18.90 Hours -> 5 Years, 333 Days, 18.90 Hours
+Solving timestep 076/123: 5 Years, 333 Days, 18.90 Hours -> 5 Years, 363 Days, 18.90 Hours
+Solving timestep 077/123: 5 Years, 363 Days, 18.90 Hours -> 6 Years, 28 Days, 13.08 Hours
+Solving timestep 078/123: 6 Years, 28 Days, 13.08 Hours  -> 6 Years, 58 Days, 13.08 Hours
+Solving timestep 079/123: 6 Years, 58 Days, 13.08 Hours  -> 6 Years, 88 Days, 13.08 Hours
+Solving timestep 080/123: 6 Years, 88 Days, 13.08 Hours  -> 6 Years, 118 Days, 13.08 Hours
+Solving timestep 081/123: 6 Years, 118 Days, 13.08 Hours -> 6 Years, 148 Days, 13.08 Hours
+Solving timestep 082/123: 6 Years, 148 Days, 13.08 Hours -> 6 Years, 178 Days, 13.08 Hours
+Solving timestep 083/123: 6 Years, 178 Days, 13.08 Hours -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 084/123: 6 Years, 208 Days, 13.08 Hours -> 6 Years, 238 Days, 13.08 Hours
+Solving timestep 085/123: 6 Years, 238 Days, 13.08 Hours -> 6 Years, 268 Days, 13.08 Hours
+Solving timestep 086/123: 6 Years, 268 Days, 13.08 Hours -> 6 Years, 298 Days, 13.08 Hours
+Solving timestep 087/123: 6 Years, 298 Days, 13.08 Hours -> 6 Years, 328 Days, 13.08 Hours
+Solving timestep 088/123: 6 Years, 328 Days, 13.08 Hours -> 6 Years, 358 Days, 13.08 Hours
+Solving timestep 089/123: 6 Years, 358 Days, 13.08 Hours -> 7 Years, 23 Days, 7.26 Hours
+Solving timestep 090/123: 7 Years, 23 Days, 7.26 Hours   -> 7 Years, 53 Days, 7.26 Hours
+Solving timestep 091/123: 7 Years, 53 Days, 7.26 Hours   -> 7 Years, 83 Days, 7.26 Hours
+Solving timestep 092/123: 7 Years, 83 Days, 7.26 Hours   -> 7 Years, 113 Days, 7.26 Hours
+Solving timestep 093/123: 7 Years, 113 Days, 7.26 Hours  -> 7 Years, 143 Days, 7.26 Hours
+Solving timestep 094/123: 7 Years, 143 Days, 7.26 Hours  -> 7 Years, 173 Days, 7.26 Hours
+Solving timestep 095/123: 7 Years, 173 Days, 7.26 Hours  -> 7 Years, 203 Days, 7.26 Hours
+Solving timestep 096/123: 7 Years, 203 Days, 7.26 Hours  -> 7 Years, 233 Days, 7.26 Hours
+Solving timestep 097/123: 7 Years, 233 Days, 7.26 Hours  -> 7 Years, 263 Days, 7.26 Hours
+Solving timestep 098/123: 7 Years, 263 Days, 7.26 Hours  -> 7 Years, 293 Days, 7.26 Hours
+Solving timestep 099/123: 7 Years, 293 Days, 7.26 Hours  -> 7 Years, 323 Days, 7.26 Hours
+Solving timestep 100/123: 7 Years, 323 Days, 7.26 Hours  -> 7 Years, 353 Days, 7.26 Hours
+Solving timestep 101/123: 7 Years, 353 Days, 7.26 Hours  -> 8 Years, 18 Days, 1.44 Hour
+Solving timestep 102/123: 8 Years, 18 Days, 1.44 Hour    -> 8 Years, 48 Days, 1.44 Hour
+Solving timestep 103/123: 8 Years, 48 Days, 1.44 Hour    -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 104/123: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 108 Days, 1.44 Hour
+Solving timestep 105/123: 8 Years, 108 Days, 1.44 Hour   -> 8 Years, 138 Days, 1.44 Hour
+Solving timestep 106/123: 8 Years, 138 Days, 1.44 Hour   -> 8 Years, 168 Days, 1.44 Hour
+Solving timestep 107/123: 8 Years, 168 Days, 1.44 Hour   -> 8 Years, 198 Days, 1.44 Hour
+Solving timestep 108/123: 8 Years, 198 Days, 1.44 Hour   -> 8 Years, 228 Days, 1.44 Hour
+Solving timestep 109/123: 8 Years, 228 Days, 1.44 Hour   -> 8 Years, 258 Days, 1.44 Hour
+Solving timestep 110/123: 8 Years, 258 Days, 1.44 Hour   -> 8 Years, 288 Days, 1.44 Hour
+Solving timestep 111/123: 8 Years, 288 Days, 1.44 Hour   -> 8 Years, 318 Days, 1.44 Hour
+Solving timestep 112/123: 8 Years, 318 Days, 1.44 Hour   -> 8 Years, 348 Days, 1.44 Hour
+Solving timestep 113/123: 8 Years, 348 Days, 1.44 Hour   -> 9 Years, 12 Days, 19.62 Hours
+Solving timestep 114/123: 9 Years, 12 Days, 19.62 Hours  -> 9 Years, 42 Days, 19.62 Hours
+Solving timestep 115/123: 9 Years, 42 Days, 19.62 Hours  -> 9 Years, 72 Days, 19.62 Hours
+Solving timestep 116/123: 9 Years, 72 Days, 19.62 Hours  -> 9 Years, 102 Days, 19.62 Hours
+Solving timestep 117/123: 9 Years, 102 Days, 19.62 Hours -> 9 Years, 132 Days, 19.62 Hours
+Solving timestep 118/123: 9 Years, 132 Days, 19.62 Hours -> 9 Years, 162 Days, 19.62 Hours
+Solving timestep 119/123: 9 Years, 162 Days, 19.62 Hours -> 9 Years, 192 Days, 19.62 Hours
+Solving timestep 120/123: 9 Years, 192 Days, 19.62 Hours -> 9 Years, 222 Days, 19.62 Hours
+Solving timestep 121/123: 9 Years, 222 Days, 19.62 Hours -> 9 Years, 252 Days, 19.62 Hours
+Solving timestep 122/123: 9 Years, 252 Days, 19.62 Hours -> 9 Years, 282 Days, 19.62 Hours
+Solving timestep 123/123: 9 Years, 282 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 123 control steps in 453 Seconds, 103 Milliseconds ***
+Solving timestep 001/123:                                -> 1 Day
+Solving timestep 002/123: 1 Day                          -> 5 Days
+Solving timestep 003/123: 5 Days                         -> 15 Days
+Solving timestep 004/123: 15 Days                        -> 30 Days
+Solving timestep 005/123: 30 Days                        -> 60 Days
+Solving timestep 006/123: 60 Days                        -> 90 Days
+Solving timestep 007/123: 90 Days                        -> 120 Days
+Solving timestep 008/123: 120 Days                       -> 150 Days
+Solving timestep 009/123: 150 Days                       -> 180 Days
+Solving timestep 010/123: 180 Days                       -> 210 Days
+Solving timestep 011/123: 210 Days                       -> 240 Days
+Solving timestep 012/123: 240 Days                       -> 270 Days
+Solving timestep 013/123: 270 Days                       -> 300 Days
+Solving timestep 014/123: 300 Days                       -> 330 Days
+Solving timestep 015/123: 330 Days                       -> 360 Days
+Solving timestep 016/123: 360 Days                       -> 1 Year, 24 Days, 18.18 Hours
+Solving timestep 017/123: 1 Year, 24 Days, 18.18 Hours   -> 1 Year, 54 Days, 18.18 Hours
+Solving timestep 018/123: 1 Year, 54 Days, 18.18 Hours   -> 1 Year, 84 Days, 18.18 Hours
+Solving timestep 019/123: 1 Year, 84 Days, 18.18 Hours   -> 1 Year, 114 Days, 18.18 Hours
+Solving timestep 020/123: 1 Year, 114 Days, 18.18 Hours  -> 1 Year, 144 Days, 18.18 Hours
+Solving timestep 021/123: 1 Year, 144 Days, 18.18 Hours  -> 1 Year, 174 Days, 18.18 Hours
+Solving timestep 022/123: 1 Year, 174 Days, 18.18 Hours  -> 1 Year, 204 Days, 18.18 Hours
+Solving timestep 023/123: 1 Year, 204 Days, 18.18 Hours  -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 024/123: 1 Year, 234 Days, 18.18 Hours  -> 1 Year, 264 Days, 18.18 Hours
+Solving timestep 025/123: 1 Year, 264 Days, 18.18 Hours  -> 1 Year, 294 Days, 18.18 Hours
+Solving timestep 026/123: 1 Year, 294 Days, 18.18 Hours  -> 1 Year, 324 Days, 18.18 Hours
+Solving timestep 027/123: 1 Year, 324 Days, 18.18 Hours  -> 1 Year, 354 Days, 18.18 Hours
+Solving timestep 028/123: 1 Year, 354 Days, 18.18 Hours  -> 2 Years, 19 Days, 12.36 Hours
+Solving timestep 029/123: 2 Years, 19 Days, 12.36 Hours  -> 2 Years, 49 Days, 12.36 Hours
+Solving timestep 030/123: 2 Years, 49 Days, 12.36 Hours  -> 2 Years, 79 Days, 12.36 Hours
+Solving timestep 031/123: 2 Years, 79 Days, 12.36 Hours  -> 2 Years, 109 Days, 12.36 Hours
+Solving timestep 032/123: 2 Years, 109 Days, 12.36 Hours -> 2 Years, 139 Days, 12.36 Hours
+Solving timestep 033/123: 2 Years, 139 Days, 12.36 Hours -> 2 Years, 169 Days, 12.36 Hours
+Solving timestep 034/123: 2 Years, 169 Days, 12.36 Hours -> 2 Years, 199 Days, 12.36 Hours
+Solving timestep 035/123: 2 Years, 199 Days, 12.36 Hours -> 2 Years, 229 Days, 12.36 Hours
+Solving timestep 036/123: 2 Years, 229 Days, 12.36 Hours -> 2 Years, 259 Days, 12.36 Hours
+Solving timestep 037/123: 2 Years, 259 Days, 12.36 Hours -> 2 Years, 289 Days, 12.36 Hours
+Solving timestep 038/123: 2 Years, 289 Days, 12.36 Hours -> 2 Years, 319 Days, 12.36 Hours
+Solving timestep 039/123: 2 Years, 319 Days, 12.36 Hours -> 2 Years, 349 Days, 12.36 Hours
+Solving timestep 040/123: 2 Years, 349 Days, 12.36 Hours -> 3 Years, 14 Days, 6.54 Hours
+Solving timestep 041/123: 3 Years, 14 Days, 6.54 Hours   -> 3 Years, 44 Days, 6.54 Hours
+Solving timestep 042/123: 3 Years, 44 Days, 6.54 Hours   -> 3 Years, 74 Days, 6.54 Hours
+Solving timestep 043/123: 3 Years, 74 Days, 6.54 Hours   -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 044/123: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 134 Days, 6.54 Hours
+Solving timestep 045/123: 3 Years, 134 Days, 6.54 Hours  -> 3 Years, 164 Days, 6.54 Hours
+Solving timestep 046/123: 3 Years, 164 Days, 6.54 Hours  -> 3 Years, 194 Days, 6.54 Hours
+Solving timestep 047/123: 3 Years, 194 Days, 6.54 Hours  -> 3 Years, 224 Days, 6.54 Hours
+Solving timestep 048/123: 3 Years, 224 Days, 6.54 Hours  -> 3 Years, 254 Days, 6.54 Hours
+Solving timestep 049/123: 3 Years, 254 Days, 6.54 Hours  -> 3 Years, 284 Days, 6.54 Hours
+Solving timestep 050/123: 3 Years, 284 Days, 6.54 Hours  -> 3 Years, 314 Days, 6.54 Hours
+Solving timestep 051/123: 3 Years, 314 Days, 6.54 Hours  -> 3 Years, 344 Days, 6.54 Hours
+Solving timestep 052/123: 3 Years, 344 Days, 6.54 Hours  -> 4 Years, 9 Days, 2592.00 Seconds
+Solving timestep 053/123: 4 Years, 9 Days, 2592.00 Seconds -> 4 Years, 39 Days, 2592.00 Seconds
+Solving timestep 054/123: 4 Years, 39 Days, 2592.00 Seconds -> 4 Years, 69 Days, 2592.00 Seconds
+Solving timestep 055/123: 4 Years, 69 Days, 2592.00 Seconds -> 4 Years, 99 Days, 2592.00 Seconds
+Solving timestep 056/123: 4 Years, 99 Days, 2592.00 Seconds -> 4 Years, 129 Days, 2592.00 Seconds
+Solving timestep 057/123: 4 Years, 129 Days, 2592.00 Seconds -> 4 Years, 159 Days, 2592.00 Seconds
+Solving timestep 058/123: 4 Years, 159 Days, 2592.00 Seconds -> 4 Years, 189 Days, 2592.00 Seconds
+Solving timestep 059/123: 4 Years, 189 Days, 2592.00 Seconds -> 4 Years, 219 Days, 2592.00 Seconds
+Solving timestep 060/123: 4 Years, 219 Days, 2592.00 Seconds -> 4 Years, 249 Days, 2592.00 Seconds
+Solving timestep 061/123: 4 Years, 249 Days, 2592.00 Seconds -> 4 Years, 279 Days, 2592.00 Seconds
+Solving timestep 062/123: 4 Years, 279 Days, 2592.00 Seconds -> 4 Years, 309 Days, 2592.00 Seconds
+Solving timestep 063/123: 4 Years, 309 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 064/123: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 3 Days, 18.90 Hours
+Solving timestep 065/123: 5 Years, 3 Days, 18.90 Hours   -> 5 Years, 33 Days, 18.90 Hours
+Solving timestep 066/123: 5 Years, 33 Days, 18.90 Hours  -> 5 Years, 63 Days, 18.90 Hours
+Solving timestep 067/123: 5 Years, 63 Days, 18.90 Hours  -> 5 Years, 93 Days, 18.90 Hours
+Solving timestep 068/123: 5 Years, 93 Days, 18.90 Hours  -> 5 Years, 123 Days, 18.90 Hours
+Solving timestep 069/123: 5 Years, 123 Days, 18.90 Hours -> 5 Years, 153 Days, 18.90 Hours
+Solving timestep 070/123: 5 Years, 153 Days, 18.90 Hours -> 5 Years, 183 Days, 18.90 Hours
+Solving timestep 071/123: 5 Years, 183 Days, 18.90 Hours -> 5 Years, 213 Days, 18.90 Hours
+Solving timestep 072/123: 5 Years, 213 Days, 18.90 Hours -> 5 Years, 243 Days, 18.90 Hours
+Solving timestep 073/123: 5 Years, 243 Days, 18.90 Hours -> 5 Years, 273 Days, 18.90 Hours
+Solving timestep 074/123: 5 Years, 273 Days, 18.90 Hours -> 5 Years, 303 Days, 18.90 Hours
+Solving timestep 075/123: 5 Years, 303 Days, 18.90 Hours -> 5 Years, 333 Days, 18.90 Hours
+Solving timestep 076/123: 5 Years, 333 Days, 18.90 Hours -> 5 Years, 363 Days, 18.90 Hours
+Solving timestep 077/123: 5 Years, 363 Days, 18.90 Hours -> 6 Years, 28 Days, 13.08 Hours
+Solving timestep 078/123: 6 Years, 28 Days, 13.08 Hours  -> 6 Years, 58 Days, 13.08 Hours
+Solving timestep 079/123: 6 Years, 58 Days, 13.08 Hours  -> 6 Years, 88 Days, 13.08 Hours
+Solving timestep 080/123: 6 Years, 88 Days, 13.08 Hours  -> 6 Years, 118 Days, 13.08 Hours
+Solving timestep 081/123: 6 Years, 118 Days, 13.08 Hours -> 6 Years, 148 Days, 13.08 Hours
+Solving timestep 082/123: 6 Years, 148 Days, 13.08 Hours -> 6 Years, 178 Days, 13.08 Hours
+Solving timestep 083/123: 6 Years, 178 Days, 13.08 Hours -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 084/123: 6 Years, 208 Days, 13.08 Hours -> 6 Years, 238 Days, 13.08 Hours
+Solving timestep 085/123: 6 Years, 238 Days, 13.08 Hours -> 6 Years, 268 Days, 13.08 Hours
+Solving timestep 086/123: 6 Years, 268 Days, 13.08 Hours -> 6 Years, 298 Days, 13.08 Hours
+Solving timestep 087/123: 6 Years, 298 Days, 13.08 Hours -> 6 Years, 328 Days, 13.08 Hours
+Solving timestep 088/123: 6 Years, 328 Days, 13.08 Hours -> 6 Years, 358 Days, 13.08 Hours
+Solving timestep 089/123: 6 Years, 358 Days, 13.08 Hours -> 7 Years, 23 Days, 7.26 Hours
+Solving timestep 090/123: 7 Years, 23 Days, 7.26 Hours   -> 7 Years, 53 Days, 7.26 Hours
+Solving timestep 091/123: 7 Years, 53 Days, 7.26 Hours   -> 7 Years, 83 Days, 7.26 Hours
+Solving timestep 092/123: 7 Years, 83 Days, 7.26 Hours   -> 7 Years, 113 Days, 7.26 Hours
+Solving timestep 093/123: 7 Years, 113 Days, 7.26 Hours  -> 7 Years, 143 Days, 7.26 Hours
+Solving timestep 094/123: 7 Years, 143 Days, 7.26 Hours  -> 7 Years, 173 Days, 7.26 Hours
+Solving timestep 095/123: 7 Years, 173 Days, 7.26 Hours  -> 7 Years, 203 Days, 7.26 Hours
+Solving timestep 096/123: 7 Years, 203 Days, 7.26 Hours  -> 7 Years, 233 Days, 7.26 Hours
+Solving timestep 097/123: 7 Years, 233 Days, 7.26 Hours  -> 7 Years, 263 Days, 7.26 Hours
+Solving timestep 098/123: 7 Years, 263 Days, 7.26 Hours  -> 7 Years, 293 Days, 7.26 Hours
+Solving timestep 099/123: 7 Years, 293 Days, 7.26 Hours  -> 7 Years, 323 Days, 7.26 Hours
+Solving timestep 100/123: 7 Years, 323 Days, 7.26 Hours  -> 7 Years, 353 Days, 7.26 Hours
+Solving timestep 101/123: 7 Years, 353 Days, 7.26 Hours  -> 8 Years, 18 Days, 1.44 Hour
+Solving timestep 102/123: 8 Years, 18 Days, 1.44 Hour    -> 8 Years, 48 Days, 1.44 Hour
+Solving timestep 103/123: 8 Years, 48 Days, 1.44 Hour    -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 104/123: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 108 Days, 1.44 Hour
+Solving timestep 105/123: 8 Years, 108 Days, 1.44 Hour   -> 8 Years, 138 Days, 1.44 Hour
+Solving timestep 106/123: 8 Years, 138 Days, 1.44 Hour   -> 8 Years, 168 Days, 1.44 Hour
+Solving timestep 107/123: 8 Years, 168 Days, 1.44 Hour   -> 8 Years, 198 Days, 1.44 Hour
+Solving timestep 108/123: 8 Years, 198 Days, 1.44 Hour   -> 8 Years, 228 Days, 1.44 Hour
+Solving timestep 109/123: 8 Years, 228 Days, 1.44 Hour   -> 8 Years, 258 Days, 1.44 Hour
+Solving timestep 110/123: 8 Years, 258 Days, 1.44 Hour   -> 8 Years, 288 Days, 1.44 Hour
+Solving timestep 111/123: 8 Years, 288 Days, 1.44 Hour   -> 8 Years, 318 Days, 1.44 Hour
+Solving timestep 112/123: 8 Years, 318 Days, 1.44 Hour   -> 8 Years, 348 Days, 1.44 Hour
+Solving timestep 113/123: 8 Years, 348 Days, 1.44 Hour   -> 9 Years, 12 Days, 19.62 Hours
+Solving timestep 114/123: 9 Years, 12 Days, 19.62 Hours  -> 9 Years, 42 Days, 19.62 Hours
+Solving timestep 115/123: 9 Years, 42 Days, 19.62 Hours  -> 9 Years, 72 Days, 19.62 Hours
+Solving timestep 116/123: 9 Years, 72 Days, 19.62 Hours  -> 9 Years, 102 Days, 19.62 Hours
+Solving timestep 117/123: 9 Years, 102 Days, 19.62 Hours -> 9 Years, 132 Days, 19.62 Hours
+Solving timestep 118/123: 9 Years, 132 Days, 19.62 Hours -> 9 Years, 162 Days, 19.62 Hours
+Solving timestep 119/123: 9 Years, 162 Days, 19.62 Hours -> 9 Years, 192 Days, 19.62 Hours
+Solving timestep 120/123: 9 Years, 192 Days, 19.62 Hours -> 9 Years, 222 Days, 19.62 Hours
+Solving timestep 121/123: 9 Years, 222 Days, 19.62 Hours -> 9 Years, 252 Days, 19.62 Hours
+Solving timestep 122/123: 9 Years, 252 Days, 19.62 Hours -> 9 Years, 282 Days, 19.62 Hours
+Solving timestep 123/123: 9 Years, 282 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 123 control steps in 479 Seconds, 876 Milliseconds ***
+verification: two full runs in 15.6 min
+
+reference  Np 496432 m3, RF 0.5807 (full resolution)
+optimized  Np 496552 m3, RF 0.5808 (full resolution)
+gain 0.02% oil at the same injected budget
+cost: 4 coarse simulations plus 2 full, 35.1 min wall
+Saved: results/res_baseline_opt.mat

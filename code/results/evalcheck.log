@@ -1,0 +1,10 @@
+validation: 3 designs emitted on 3 workers
+=== 3 workers, 05:35:54 ===
+=== evaluated, 05:48:59 ===
+{Error using assert
+validate_evaluator: outputs incomplete
+Error in validate_evaluator (line 42)
+    assert(~any(isnan(Jnew)), 'validate_evaluator: outputs incomplete');
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

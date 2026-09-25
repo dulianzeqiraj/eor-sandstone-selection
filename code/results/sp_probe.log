@@ -1,0 +1,259 @@
+
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+=== 1. CHEMICAL FIELDS THE DECK GENERATES ===
+  muWMult
+  dps
+  rrf
+  rhoR
+  adsInx
+  adsMax
+  ads
+  mixPar
+  cpmax
+  plyshearMult
+  ift
+  miscfact
+  muWSft
+  surfads
+  adsInxSft
+  rhoRSft
+  dps: per region [0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05], region one value 0.05 adopted
+  rrf: per region [1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3], region one value 1.3 adopted
+  rhoR: per region [2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600], region one value 2600 adopted
+  adsInx: per region [2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2], region one value 2 adopted
+  adsMax: per region [2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05], region one value 2.5e-05 adopted
+  rhoRSft: per region [2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650], region one value 2650 adopted
+  adsInxSft: per region [1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1], region one value 1 adopted
+muWSft renormalized by 1.639 so the zero surfactant multiplier is one
+plyshearMult dropped: no shear, matching the polymer line
+16 chemical fields merged onto the Egg fluid
+model built: GenericSurfactantPolymerModel (water-oil)
+Solving timestep 1/8:          -> 3 Days, 18 Hours
+Solving timestep 2/8: 3 Days, 18 Hours -> 7 Days, 12 Hours
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 1 iterations for timestep of length 3 Days, 18 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Solving timestep 3/8: 7 Days, 12 Hours -> 15 Days
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 2 iterations for timestep of length 7 Days, 12 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 2 iterations for timestep of length 3 Days, 18 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+Solving timestep 4/8: 15 Days  -> 30 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 1 iterations for timestep of length 15 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 1 iterations for timestep of length 7 Days, 12 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 1 iterations for timestep of length 3 Days, 18 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 1 iterations for timestep of length 1 Day, 21 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 2 iterations for timestep of length 22 Hours, 1800 Seconds. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 6 iterations for timestep of length 11 Hours, 900 Seconds. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT2: Control mode changed from rate to bhp.
+Solving timestep 5/8: 30 Days  -> 60 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 1 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 1 iterations for timestep of length 15 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 2 iterations for timestep of length 7 Days, 12 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 2 iterations for timestep of length 3 Days, 18 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solver did not converge in 25 iterations for timestep of length 1 Day, 21 Hours. Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp (line 140)
+] 
+Solver failure after 1 iterations for timestep of length 22 Hours, 1800 Seconds. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+{Error using NonLinearSolver/solveTimestep (line 280)
+Did not find a solution: Maximum number of substeps stopped timestep reduction
+
+Error in simulateScheduleAD (line 295)
+            [state, report] = solver.solveTimestep(state0, dt, model,...
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in probe_sp (line 140)
+[ws, states] = simulateScheduleAD(state0p, model, sched, ...
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

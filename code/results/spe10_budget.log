@@ -1,0 +1,1478 @@
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+=== SPE10 BUDGET REPLAY: 33000 cells, 23 coarse steps ===
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 4 workers.
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+*** Simulation complete. Solved 23 control steps in 1564 Seconds, 476 Milliseconds ***
+  [spe10-lhs3] slug 1.366 c 0.656 start 0.994 -> J 2.4539 MUSD, Np 9240.8  (23 steps, 1567 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 05/23: 50 Days                        -> 100 Days
+*** Simulation complete. Solved 23 control steps in 1925 Seconds, 30 Milliseconds ***
+  [spe10-lhs2] slug 1.594 c 0.227 start 0.078 -> J 3.0418 MUSD, Np 10381  (23 steps, 1928 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1976 Seconds, 305 Milliseconds ***
+  [spe10-lhs4] slug 0.442 c 0.383 start 0.489 -> J 2.6811 MUSD, Np 9484.8  (23 steps, 1979 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+*** Simulation complete. Solved 23 control steps in 2166 Seconds, 838 Milliseconds ***
+  [spe10-lhs1] slug 1.604 c 0.966 start 0.297 -> J 3.3605 MUSD, Np 12628  (23 steps, 2169 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+*** Simulation complete. Solved 23 control steps in 1686 Seconds, 528 Milliseconds ***
+  [spe10-lhs8] slug 0.905 c 0.834 start 0.820 -> J 2.6548 MUSD, Np 10283  (23 steps, 1687 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 04/23: 25 Days                        -> 50 Days
+*** Simulation complete. Solved 23 control steps in 1652 Seconds, 501 Milliseconds ***
+  [spe10-lhs5] slug 1.036 c 0.472 start 0.660 -> J 2.6724 MUSD, Np 10073  (23 steps, 1653 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+*** Simulation complete. Solved 23 control steps in 1791 Seconds, 805 Milliseconds ***
+  [spe10-lhs7] slug 2.261 c 0.764 start 0.709 -> J 2.8007 MUSD, Np 10822  (23 steps, 1793 s)
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1997 Seconds, 422 Milliseconds ***
+  [spe10-lhs6] slug 2.037 c 0.546 start 0.192 -> J 3.3559 MUSD, Np 11847  (23 steps, 1998 s)
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+*** Simulation complete. Solved 23 control steps in 1422 Seconds, 49 Milliseconds ***
+  [spe10-lhs9] slug 1.886 c 0.185 start 0.505 -> J 2.5991 MUSD, Np 9378.5  (23 steps, 1422 s)
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1546 Seconds, 820 Milliseconds ***
+  [spe10-lhs10] slug 0.658 c 0.601 start 0.333 -> J 3.0755 MUSD, Np 10874  (23 steps, 1547 s)
+LHS library saved: 10 designs, best J 3.3605 MUSD
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 945 Seconds, 184 Milliseconds ***
+  [spe10-direct] slug 1.400 c 0.562 start 0.500 -> J 2.9653 MUSD, Np 11094  (23 steps, 950 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 964 Seconds, 903 Milliseconds ***
+  [spe10-direct] slug 1.900 c 0.562 start 0.500 -> J 2.9653 MUSD, Np 11094  (23 steps, 965 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 944 Seconds, 893 Milliseconds ***
+  [spe10-direct] slug 0.900 c 0.562 start 0.500 -> J 2.9653 MUSD, Np 11094  (23 steps, 945 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1022 Seconds, 625 Milliseconds ***
+  [spe10-direct] slug 1.400 c 0.781 start 0.500 -> J 3.0771 MUSD, Np 11702  (23 steps, 1023 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 920 Seconds, 393 Milliseconds ***
+  [spe10-direct] slug 1.400 c 0.781 start 0.750 -> J 2.7227 MUSD, Np 10536  (23 steps, 921 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1055 Seconds, 440 Milliseconds ***
+  [spe10-direct] slug 1.400 c 0.781 start 0.250 -> J 3.3947 MUSD, Np 12394  (23 steps, 1056 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1033 Seconds, 15 Milliseconds ***
+  [spe10-direct] slug 1.900 c 0.781 start 0.250 -> J 3.3947 MUSD, Np 12394  (23 steps, 1033 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1119 Seconds, 830 Milliseconds ***
+  [spe10-direct] slug 0.900 c 0.781 start 0.250 -> J 3.3618 MUSD, Np 12034  (23 steps, 1120 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1697 Seconds, 795 Milliseconds ***
+  [spe10-direct] slug 1.400 c 1.000 start 0.250 -> J 3.4772 MUSD, Np 12885  (23 steps, 1698 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1670 Seconds, 904 Milliseconds ***
+  [spe10-direct] slug 1.400 c 1.000 start 0.500 -> J 3.1463 MUSD, Np 12144  (23 steps, 1671 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Matrix is close to singular or badly scaled. Results may be inaccurate. RCOND =  3.411756e-25.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)
+] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver failure after 8 iterations for timestep of length 6 Days, 6 Hours. Cutting timestep.
+Failure reason: Linear solver failure: : Linear system rhs must have finite entries.
+Cutting timestep.
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver failure after 10 iterations for timestep of length 3 Days, 3 Hours. Cutting timestep.
+Failure reason: Linear solver failure: : Linear system rhs must have finite entries.
+Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 1 Day, 13 Hours, 1800 Seconds. Cutting timestep.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1 Hour, 1191 Seconds, 253 Milliseconds ***
+  [spe10-direct] slug 1.400 c 1.000 start 0.000 -> J 3.5736 MUSD, Np 12696  (23 steps, 4791 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Matrix is close to singular or badly scaled. Results may be inaccurate. RCOND =  3.411756e-25.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)
+] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver failure after 8 iterations for timestep of length 6 Days, 6 Hours. Cutting timestep.
+Failure reason: Linear solver failure: : Linear system rhs must have finite entries.
+Cutting timestep.
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver failure after 10 iterations for timestep of length 3 Days, 3 Hours. Cutting timestep.
+Failure reason: Linear solver failure: : Linear system rhs must have finite entries.
+Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 1 Day, 13 Hours, 1800 Seconds. Cutting timestep.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1 Hour, 898 Seconds, 155 Milliseconds ***
+  [spe10-direct] slug 1.900 c 1.000 start 0.000 -> J 3.5736 MUSD, Np 12696  (23 steps, 4498 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Matrix is close to singular or badly scaled. Results may be inaccurate. RCOND =  3.411756e-25.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)
+] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver failure after 8 iterations for timestep of length 6 Days, 6 Hours. Cutting timestep.
+Failure reason: Linear solver failure: : Linear system rhs must have finite entries.
+Cutting timestep.
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver failure after 10 iterations for timestep of length 3 Days, 3 Hours. Cutting timestep.
+Failure reason: Linear solver failure: : Linear system rhs must have finite entries.
+Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 1 Day, 13 Hours, 1800 Seconds. Cutting timestep.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1 Hour, 1461 Seconds, 488 Milliseconds ***
+  [spe10-direct] slug 0.900 c 1.000 start 0.000 -> J 3.4708 MUSD, Np 11703  (23 steps, 5062 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver did not converge in 40 iterations for timestep of length 6 Days, 6 Hours. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 3 Days, 3 Hours. Cutting timestep.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1853 Seconds, 649 Milliseconds ***
+  [spe10-direct] slug 1.400 c 0.781 start 0.000 -> J 3.7795 MUSD, Np 12957  (23 steps, 1854 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1050 Seconds, 159 Milliseconds ***
+  [spe10-direct] slug 1.400 c 0.781 start 0.250 -> J 3.3947 MUSD, Np 12394  (23 steps, 1050 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver did not converge in 40 iterations for timestep of length 6 Days, 6 Hours. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 3 Days, 3 Hours. Cutting timestep.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1751 Seconds, 785 Milliseconds ***
+  [spe10-direct] slug 1.900 c 0.781 start 0.000 -> J 3.7795 MUSD, Np 12957  (23 steps, 1752 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver did not converge in 40 iterations for timestep of length 6 Days, 6 Hours. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 3 Days, 3 Hours. Cutting timestep.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1932 Seconds, 907 Milliseconds ***
+  [spe10-direct] slug 0.900 c 0.781 start 0.000 -> J 3.6732 MUSD, Np 12049  (23 steps, 1933 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Matrix is close to singular or badly scaled. Results may be inaccurate. RCOND =  3.411756e-25.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)
+] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver failure after 8 iterations for timestep of length 6 Days, 6 Hours. Cutting timestep.
+Failure reason: Linear solver failure: : Linear system rhs must have finite entries.
+Cutting timestep.
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+[Warning: Negative oil compressibility present!] 
+[> In getFluxAndPropsOil_BO (line 99)
+In equationsOilWaterPolymer (line 119)
+In OilWaterPolymerModel/getEquations (line 44)
+In PhysicalModel/stepFunction (line 717)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In coarse_eval (line 43)
+In run_spe10_budget/evalCount (line 105)
+In run_spe10_budget (line 84)] 
+Solver failure after 10 iterations for timestep of length 3 Days, 3 Hours. Cutting timestep.
+Failure reason: Linear solver failure: : Linear system rhs must have finite entries.
+Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 1 Day, 13 Hours, 1800 Seconds. Cutting timestep.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1 Hour, 1596 Seconds, 599 Milliseconds ***
+  [spe10-direct] slug 1.400 c 1.000 start 0.000 -> J 3.5736 MUSD, Np 12696  (23 steps, 5197 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1332 Seconds, 764 Milliseconds ***
+  [spe10-direct] slug 1.400 c 0.562 start 0.000 -> J 3.6188 MUSD, Np 12235  (23 steps, 1333 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 1041 Seconds, 46 Milliseconds ***
+  [spe10-direct] slug 1.400 c 0.781 start 0.250 -> J 3.3947 MUSD, Np 12394  (23 steps, 1041 s)
+direct route done: 20 calls, best J 3.7795 MUSD at slug 1.400 c 0.781 start 0.000
+run_spe10_budget done; read the verdict with spe10_analyze

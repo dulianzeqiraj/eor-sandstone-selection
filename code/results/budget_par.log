@@ -1,0 +1,38 @@
+=== planner: init ===
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+LHS: 10 designs, 0 reused from the stopped run
+round 1: 10 designs on 7 workers
+=== round 1 on 7 workers, 06:03:01 ===
+--- round 1 evaluated, 06:51:29 ---
+LHS complete: best 191.7254 MUSD
+round 2: 1 designs on 1 workers
+=== round 2 on 1 workers, 06:51:47 ===
+--- round 2 evaluated, 07:04:13 ---
+round 3: 6 designs on 6 workers
+=== round 3 on 6 workers, 07:04:26 ===
+--- round 3 evaluated, 07:39:51 ---
+poll done: 7 calls used, incumbent 189.1531 MUSD, step [0.5 0.219 0.25]
+round 4: 6 designs on 6 workers
+=== round 4 on 6 workers, 07:40:04 ===
+--- round 4 evaluated, 08:20:40 ---
+poll done: 13 calls used, incumbent 191.6139 MUSD, step [0.5 0.219 0.25]
+direct route finished at 13 calls
+=== planner: finish ===
+written: res_lhs.mat (10 designs), res_direct.mat (13 calls)
+direct best 191.6139 MUSD at slug 1.400 c 0.562 start 0.000
+=== data collection complete, 08:21:08 ===

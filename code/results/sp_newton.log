@@ -1,0 +1,217 @@
+
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+=== 1. CHEMICAL FIELDS THE DECK GENERATES ===
+  muWMult
+  dps
+  rrf
+  rhoR
+  adsInx
+  adsMax
+  ads
+  mixPar
+  cpmax
+  plyshearMult
+  ift
+  miscfact
+  muWSft
+  surfads
+  adsInxSft
+  rhoRSft
+  dps: per region [0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05 0.05], region one value 0.05 adopted
+  rrf: per region [1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3], region one value 1.3 adopted
+  rhoR: per region [2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600 2600], region one value 2600 adopted
+  adsInx: per region [2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2], region one value 2 adopted
+  adsMax: per region [2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05 2.5e-05], region one value 2.5e-05 adopted
+  rhoRSft: per region [2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650 2650], region one value 2650 adopted
+  adsInxSft: per region [1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1], region one value 1 adopted
+muWSft renormalized by 1.639 so the zero surfactant multiplier is one
+plyshearMult dropped: no shear, matching the polymer line
+16 chemical fields merged onto the Egg fluid
+model built: GenericSurfactantPolymerModel (water-oil)
+Solving timestep 1/3:         -> 3 Days, 18 Hours
+Solving timestep 2/3: 3 Days, 18 Hours -> 7 Days, 12 Hours
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp_newton (line 29)
+] 
+Solver failure after 1 iterations for timestep of length 3 Days, 18 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Solving timestep 3/3: 7 Days, 12 Hours -> 15 Days
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp_newton (line 29)
+] 
+Solver failure after 2 iterations for timestep of length 7 Days, 12 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_sp_newton (line 29)
+] 
+Solver failure after 2 iterations for timestep of length 3 Days, 18 Hours. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+*** Simulation complete. Solved 3 control steps in 99 Seconds, 212 Milliseconds ***
+
+=== manual Newton on the failing step, dt 15 days ===
+[it  1] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[it  1] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it  2] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+   null vector analysis of the iteration 2 matrix:
+   two smallest singular values: 0, 0
+   null comp 0.245: var block water        cell 15820  sW 0.3479 cp 0.0697 cs 0.489
+   null comp 0.218: var block closureWells cell 6      sW 0.1000 cp 0 cs 0
+   null comp 0.210: var block water        cell 288    sW 0.9999 cp 2.94 cs 19.5
+   null comp 0.187: var block water        cell 8162   sW 1.0000 cp 2.94 cs 19.7
+   null comp 0.179: var block water        cell 10877  sW 1.0000 cp 2.94 cs 19.6
+   null comp 0.179: var block water        cell 13592  sW 1.0000 cp 2.94 cs 19.8
+   null comp 0.169: var block water        cell 5447   sW 1.0000 cp 2.94 cs 19.7
+   null comp 0.169: var block closureWells cell 1      sW 0.1000 cp 0 cs 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it  2] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it  3] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it  3] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it  4] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it  4] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it  5] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it  5] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it  6] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it  6] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it  7] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it  7] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it  8] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it  8] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it  9] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it  9] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it 10] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it 10] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it 11] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it 11] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+[it 12] matrix 74248x74248, nonfinite A 0, b 0, dead rows 0
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In probe_sp_newton (line 111)
+] 
+[it 12] conv 0 | p [395.7, 411] bar | sW [0, 1] | cp [0, 3] | cs [0, 20.71] | nonfinite 0
+
+done

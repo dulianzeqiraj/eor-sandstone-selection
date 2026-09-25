@@ -1,0 +1,104 @@
+
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+lowsal build: swc 0.201, sor HS 0.150 -> LS 0.100, salinity 35 -> 1.75 kg/m3
+HS family against the Egg curves: max difference 0
+active relperm class: LowSalRelativePermeability
+live path: salinity moves krW by up to 0.01548 and krO by up to 0.02034
+live path check PASSED: the interpolation is in the simulating class
+Solving timestep 1/8:          -> 3 Days, 18 Hours
+Solving timestep 2/8: 3 Days, 18 Hours -> 7 Days, 12 Hours
+Solving timestep 3/8: 7 Days, 12 Hours -> 15 Days
+Solving timestep 4/8: 15 Days  -> 30 Days
+Solving timestep 5/8: 30 Days  -> 60 Days
+Solving timestep 6/8: 60 Days  -> 120 Days
+Solving timestep 7/8: 120 Days -> 180 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_lowsal (line 79)
+] 
+Solver failure after 2 iterations for timestep of length 60 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_lowsal (line 79)
+] 
+Solver failure after 2 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+Solving timestep 8/8: 180 Days -> 240 Days
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_lowsal (line 79)
+] 
+Solver failure after 2 iterations for timestep of length 60 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_lowsal (line 79)
+] 
+Solver failure after 2 iterations for timestep of length 30 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+[Warning: Matrix is singular to working precision.] 
+[> In BackslashSolverAD/solveLinearSystem (line 21)
+In LinearSolverAD/solveLinearProblem (line 361)
+In PhysicalModel/stepFunction (line 739)
+In ReservoirModel/stepFunction (line 307)
+In NonLinearSolver/solveMinistep (line 374)
+In NonLinearSolver/solveTimestep (line 210)
+In simulateScheduleAD (line 295)
+In probe_lowsal (line 79)
+] 
+Solver failure after 2 iterations for timestep of length 15 Days. Cutting timestep.
+Failure reason: Linear solver produced non-finite values.
+Cutting timestep.
+*** Simulation complete. Solved 8 control steps in 144 Seconds, 812 Milliseconds ***
+smoke test PASSED: 8 steps in 2.4 min
+salt: initial 3325 t, injected 267.1 t, produced 29.94 t, final 3571 t
+mass balance residual: -0.0024 of the total
+salinity range at the end: [1.75, 35] kg/m3
+
+probe complete; run_lowsal inherits this construction

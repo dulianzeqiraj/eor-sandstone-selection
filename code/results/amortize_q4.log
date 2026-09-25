@@ -1,0 +1,228 @@
+=== AMORTIZATION Q4 NOMINEES: 3 designs, serial, trajectories stored ===
+Welcome to the MATLAB Reservoir Simulation Toolbox (MRST)!
+You are using the release version 2026a. To download other versions of MRST
+and view examples and relevant publications, please visit www.mrst.no
+
+Useful commands for getting started:
+ - List all introductory examples:   mrstExamples()
+ - List all modules:                 mrstPath('list')
+ - Load modules using GUI:           mrstModule('gui')
+ - Explore all available data sets:  mrstDatasetGUI()
+ - List examples of a module:        mrstExamples('ad-blackoil')
+ - Explore modules and publications: mrstExploreModules()
+ - Show all examples in all modules: mrstExamples('all')
+ - Show settings for MRST:           mrstSettings()
+ - Display this message:             mrstStartupMessage()
+
+For assistance and discussions about MRST, please visit our mailing list at
+	www.sintef.no/projectweb/mrst/forum/ (sintef-mrst@googlegroups.com)
+For some common queries, see our FAQ: www.sintef.no/projectweb/mrst/faq/
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+Well INJECT1: Control mode changed from bhp to rate.
+Well INJECT4: Control mode changed from bhp to rate.
+Well INJECT7: Control mode changed from bhp to rate.
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from bhp to rate.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from rate to bhp.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Well INJECT3: Control mode changed from bhp to rate.
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Well INJECT3: Control mode changed from rate to bhp.
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Well INJECT5: Control mode changed from rate to bhp.
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT5: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from bhp to rate.
+Well INJECT4: Control mode changed from bhp to rate.
+Well INJECT5: Control mode changed from bhp to rate.
+Well INJECT7: Control mode changed from bhp to rate.
+Well INJECT7: Control mode changed from rate to bhp.
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Well INJECT7: Control mode changed from bhp to rate.
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Well INJECT3: Control mode changed from bhp to rate.
+Well INJECT8: Control mode changed from bhp to rate.
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Well INJECT6: Control mode changed from bhp to rate.
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Well INJECT1: Control mode changed from bhp to rate.
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 483 Seconds, 445 Milliseconds ***
+  [amort-q4n1] slug 1.200 c 0.625 start 0.000 -> J 189.7112 MUSD, Np 5.598e+05  (23 steps, 485 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from rate to bhp.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 12 Days, 12 Hours. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 6 Days, 6 Hours. Cutting timestep.
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 12 Days, 12 Hours. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 6 Days, 6 Hours. Cutting timestep.
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Well INJECT5: Control mode changed from rate to bhp.
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 25 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 12 Days, 12 Hours. Cutting timestep.
+Well INJECT5: Control mode changed from rate to bhp.
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 50 Days. Cutting timestep.
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Solver did not converge in 40 iterations for timestep of length 200 Days. Cutting timestep.
+Solver did not converge in 40 iterations for timestep of length 100 Days. Cutting timestep.
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT5: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from bhp to rate.
+Well INJECT4: Control mode changed from bhp to rate.
+Well INJECT7: Control mode changed from bhp to rate.
+Well INJECT2: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from bhp to rate.
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Well INJECT5: Control mode changed from bhp to rate.
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Well INJECT7: Control mode changed from bhp to rate.
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Well INJECT3: Control mode changed from bhp to rate.
+Well INJECT8: Control mode changed from bhp to rate.
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Well INJECT6: Control mode changed from bhp to rate.
+Well INJECT1: Control mode changed from bhp to rate.
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 2912 Seconds, 604 Milliseconds ***
+  [amort-q4n2] slug 1.200 c 1.000 start 0.000 -> J 181.5780 MUSD, Np 5.5235e+05  (23 steps, 2913 s)
+Solving timestep 01/23:                                -> 6 Days, 6 Hours
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+Well INJECT1: Control mode changed from bhp to rate.
+Well INJECT4: Control mode changed from bhp to rate.
+Well INJECT7: Control mode changed from bhp to rate.
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from bhp to rate.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from rate to bhp.
+Solving timestep 02/23: 6 Days, 6 Hours                -> 12 Days, 12 Hours
+Well INJECT3: Control mode changed from bhp to rate.
+Solving timestep 03/23: 12 Days, 12 Hours              -> 25 Days
+Solving timestep 04/23: 25 Days                        -> 50 Days
+Solving timestep 05/23: 50 Days                        -> 100 Days
+Solving timestep 06/23: 100 Days                       -> 200 Days
+Solving timestep 07/23: 200 Days                       -> 1 Year, 34 Days, 18.18 Hours
+Solving timestep 08/23: 1 Year, 34 Days, 18.18 Hours   -> 1 Year, 234 Days, 18.18 Hours
+Well INJECT3: Control mode changed from rate to bhp.
+Solving timestep 09/23: 1 Year, 234 Days, 18.18 Hours  -> 2 Years, 69 Days, 12.36 Hours
+Solving timestep 10/23: 2 Years, 69 Days, 12.36 Hours  -> 2 Years, 269 Days, 12.36 Hours
+Well INJECT5: Control mode changed from rate to bhp.
+Solving timestep 11/23: 2 Years, 269 Days, 12.36 Hours -> 3 Years, 104 Days, 6.54 Hours
+Solving timestep 12/23: 3 Years, 104 Days, 6.54 Hours  -> 3 Years, 304 Days, 6.54 Hours
+Solving timestep 13/23: 3 Years, 304 Days, 6.54 Hours  -> 4 Years, 139 Days, 2592.00 Seconds
+Well INJECT1: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from rate to bhp.
+Well INJECT3: Control mode changed from rate to bhp.
+Well INJECT4: Control mode changed from rate to bhp.
+Well INJECT5: Control mode changed from rate to bhp.
+Well INJECT6: Control mode changed from rate to bhp.
+Well INJECT7: Control mode changed from rate to bhp.
+Well INJECT8: Control mode changed from rate to bhp.
+Well INJECT2: Control mode changed from bhp to rate.
+Well INJECT4: Control mode changed from bhp to rate.
+Well INJECT5: Control mode changed from bhp to rate.
+Well INJECT7: Control mode changed from bhp to rate.
+Solving timestep 14/23: 4 Years, 139 Days, 2592.00 Seconds -> 4 Years, 339 Days, 2592.00 Seconds
+Solving timestep 15/23: 4 Years, 339 Days, 2592.00 Seconds -> 5 Years, 173 Days, 18.90 Hours
+Solving timestep 16/23: 5 Years, 173 Days, 18.90 Hours -> 6 Years, 8 Days, 13.08 Hours
+Solving timestep 17/23: 6 Years, 8 Days, 13.08 Hours   -> 6 Years, 208 Days, 13.08 Hours
+Well INJECT3: Control mode changed from bhp to rate.
+Well INJECT8: Control mode changed from bhp to rate.
+Solving timestep 18/23: 6 Years, 208 Days, 13.08 Hours -> 7 Years, 43 Days, 7.26 Hours
+Well INJECT6: Control mode changed from bhp to rate.
+Well INJECT1: Control mode changed from bhp to rate.
+Solving timestep 19/23: 7 Years, 43 Days, 7.26 Hours   -> 7 Years, 243 Days, 7.26 Hours
+Solving timestep 20/23: 7 Years, 243 Days, 7.26 Hours  -> 8 Years, 78 Days, 1.44 Hour
+Solving timestep 21/23: 8 Years, 78 Days, 1.44 Hour    -> 8 Years, 278 Days, 1.44 Hour
+Solving timestep 22/23: 8 Years, 278 Days, 1.44 Hour   -> 9 Years, 112 Days, 19.62 Hours
+Solving timestep 23/23: 9 Years, 112 Days, 19.62 Hours -> 9 Years, 312 Days, 19.62 Hours
+*** Simulation complete. Solved 23 control steps in 491 Seconds, 782 Milliseconds ***
+  [amort-q4n3] slug 1.061 c 0.625 start 0.000 -> J 188.7141 MUSD, Np 5.5665e+05  (23 steps, 492 s)
+
+Saved: results/res_amortize_q4.mat
+  slug 1.2000 c 0.6250 -> J 189.7112 MUSD
+  slug 1.2000 c 1.0000 -> J 181.5780 MUSD
+  slug 1.0609 c 0.6250 -> J 188.7141 MUSD
