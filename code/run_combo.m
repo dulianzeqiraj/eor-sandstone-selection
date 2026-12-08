@@ -1,18 +1,17 @@
 function run_combo()
 %RUN_COMBO  Polymer in low salinity water: the combination, verified.
 %
-%   The draft's own claim, "low salinity brine as the make up water of a
-%   polymer flood", measured. One new full resolution simulation: continuous
+%   Low salinity brine as the make up water of a polymer flood. One new full resolution simulation: continuous
 %   polymer at the NPV optimal concentration, carried by twenty fold diluted
 %   water, against the stored null of the same model class. The polymer and
 %   the salinity descriptions are byte identical to the ones their solo
-%   verified runs used, so the synergy question is clean: does the
-%   combination beat the sum of its parts?
+%   verified runs used, so the combination can be compared with the
+%   sum of the two separate increments.
 %
-%   The class swap price is declared up front: the solo polymer runs used
+%   The two model classes differ: the solo polymer runs used
 %   the legacy polymer class and this run uses the generic based low
-%   salinity class, and the two agree at the null within 0.096 percent, so
-%   synergy conclusions are read above that floor.
+%   salinity class, and the two agree at the null within 0.096 percent, so a
+%   difference from the sum smaller than that is not read as an interaction.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);
@@ -103,7 +102,7 @@ R.qo = qo; R.qw = qw; R.qwi = qwi; R.dt = dt;
 R.walltime_min = toc(t0)/60;
 save(fullfile(here, 'results', 'res_combo.mat'), '-v7', 'R');
 
-% the synergy reading, with the cross class floor stated
+% the combination against the sum of the parts, and the cross class difference
 dPoly = 27.17;   % MUSD, verified solo continuous polymer, legacy class
 dLS   = L.R.dNPV / 1e6;
 fprintf('\n=== KOMBINIMI, REZOLUCION I PLOTE, KUNDREJT NUL ===\n');

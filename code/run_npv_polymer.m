@@ -1,12 +1,12 @@
 function run_npv_polymer()
 %RUN_NPV_POLYMER  Polymer design under the NPV objective, with live progress.
 %
-%   The economic closing of the loop: the declared price deck prices what
+%   Polymer design under NPV: the price deck prices what
 %   the method consumes, the proxy sweeps the design space under NPV in
 %   seconds, and the interior optimum it nominates goes to one full
 %   resolution verification whose measured rates give the only NPV the
-%   article reports. Progress lands in results/progress.json after every
-%   stage and every simulation step, for the live window.
+%   article reports. Progress is written to results/progress.json after
+%   every stage and every simulation step.
 %
 %   Stages and their share of the progress bar:
 %      0-  5   deck, paths, stored results
@@ -186,8 +186,8 @@ R.proxy_dNPV_table = dNPV; R.slugs = slugs; R.concs = concs;
 R.walltime_min = tV/60;
 save(fullfile(here, 'results', 'res_npv_polymer.mat'), '-v7', 'R');
 
-% append to the verified design library, the accumulating truth set that the
-% proxy calibration and the future learned surrogate both feed on
+% append to the verified design library, which the proxy calibration and
+% the surrogate read
 entry = struct('slugPV', slugStar, 'cfrac', cStar, 'c_inj', cinj, ...
                'Np', NpV, 'dNp', R.dNp_vs_null, 'npv', npvV, ...
                'dNPV', R.dNPV, 'poly_kg', R.poly_kg, ...

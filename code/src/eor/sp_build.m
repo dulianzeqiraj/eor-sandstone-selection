@@ -2,10 +2,10 @@ function [model, state0p, W0, isProd, inj, cp_inj, cs_inj, model0] = sp_build()
 %SP_BUILD  The single source of the SP construction on the Egg case.
 %
 %   Everything the probes and the production runs share: the chemistry read
-%   from the shipped tutorial deck, the region constants collapsed with
-%   declaration, the viscosity renormalization that protects the null test,
+%   from the shipped tutorial deck, the region constants reduced to one
+%   region, the viscosity renormalization that protects the null test,
 %   shear excluded to match the polymer line, the two family relative
-%   permeability assembly, and the model itself. Change it here or nowhere.
+%   permeability assembly, and the model itself. Changes are made here only.
 
 run(fullfile(mrst_root(), 'startup.m'));
 mrstModule add test-suite ad-core ad-blackoil ad-props deckformat ad-eor
@@ -33,7 +33,7 @@ for i = 1:numel(chem)
 end
 % The tutorial deck carries two saturation regions, so its rock chemistry
 % constants arrive as per region vectors; the Egg model is single region,
-% and region one is the declared choice, printed so nothing is silent.
+% and region one is used; the choice is printed.
 for cf = {'dps','rrf','rhoR','adsInx','adsMax','cpmax','csmax','mixPar', ...
           'rhoRSft','adsInxSft'}
     nm = cf{1};
@@ -56,7 +56,7 @@ fprintf('muWSft renormalized by %.4g so the zero surfactant multiplier is one\n'
 % Shear thinning is excluded at this stage, the declared choice matching the
 % polymer line, which also runs without shear; the tutorial ships a NOSHEAR
 % variant for the same reason. The shear machinery divides by face fluxes
-% and is the standing suspect for non finite values on stagnant faces.
+% and is the likely source of non finite values on stagnant faces.
 if isfield(f, 'plyshearMult')
     f = rmfield(f, 'plyshearMult');
     fprintf('plyshearMult dropped: no shear, matching the polymer line\n');
@@ -102,8 +102,8 @@ fprintf('model built: %s\n', cls);
 W0 = tc.schedule.control(1).W;
 isProd = [W0.sign] < 0;
 inj = find(~isProd);
-cp_inj = 2.0;      % kg/m3, the tutorial WPOLYMER value          [CALIBRATE]
-cs_inj = 20.0;     % kg/m3, the tutorial WSURFACT value          [CALIBRATE]
+cp_inj = 2.0;      % kg/m3, the tutorial WPOLYMER value          [assumed]
+cs_inj = 20.0;     % kg/m3, the tutorial WSURFACT value          [assumed]
 
 state0p = tc.state0;
 state0p.cp    = zeros(G.cells.num, 1);
@@ -117,6 +117,6 @@ model.useCNVConvergence = true;
 % the [0, 1] walls, where the immiscible family's table extrapolation has
 % zero slope and the Jacobian goes singular; the manual Newton walk of
 % probe_sp_newton showed exactly this. Limiting the per iteration
-% saturation change is the sanctioned remedy and costs only iterations.
+% saturation change is the usual remedy and costs only iterations.
 model.dsMaxAbs = 0.2;
 end

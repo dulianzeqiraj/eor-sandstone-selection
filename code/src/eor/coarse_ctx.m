@@ -1,8 +1,8 @@
 function ctx = coarse_ctx()
 %COARSE_CTX  The one evaluator every route of the budget experiment shares.
 %
-%   Fairness in the experiment of Section 8.3 rests on all three routes
-%   paying the same currency for the same function, so the evaluator is
+%   The experiment of Section 4 of the paper rests on all three routes
+%   being charged in calls of the same function, so the evaluator is
 %   built once here and consumed by the direct route, the physics proxy
 %   route and the learned surrogate route alike. It is the polymer
 %   construction the verified runs used, on the coarse schedule the proxy
@@ -10,13 +10,13 @@ function ctx = coarse_ctx()
 %
 %   The design vector is three dimensional and deliberately wider than the
 %   proxy can see:
-%       u(1) slug size in pore volumes injected, [0.2, 2.4]
+%       u(1) nominal slug size in pore volumes, [0.4, 2.4]
 %       u(2) concentration as a fraction of the declared c_inj, [0.125, 1]
 %       u(3) start of polymer injection in pore volumes, [0, 1]
 %   The third coordinate is the secondary against tertiary question. The
-%   Buckley Leverett proxy of Section 8 carries no notion of when injection
-%   starts, so this coordinate is exactly the blind spot the registered
-%   hypothesis predicts, and it is in the space on purpose.
+%   Buckley Leverett proxy of Section 4.2 carries no notion of when injection
+%   starts, so this coordinate is one the proxy cannot see, and it is
+%   in the space on purpose.
 
 run(fullfile(mrst_root(), 'startup.m'));
 mrstModule add test-suite ad-core ad-blackoil ad-props deckformat ad-eor

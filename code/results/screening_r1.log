@@ -1,0 +1,73 @@
+
+=== SELECTION LAYER, SANDSTONE CATALOG ===
+AHP weights (lambda_max = 7.1400, CR = 0.0177):
+  visc   0.3381
+  T      0.2217
+  k      0.1524
+  so     0.1124
+  tds    0.0788
+  api    0.0568
+  depth  0.0398
+
+--- S1 deep light sand ---
+method                       gate   score    topsis  
+N2 / flue gas                out    0.0000   0.0000  
+HC miscible                  in     0.7136   0.5498  
+CO2 miscible (WAG default)   in     1.0000   1.0000  
+Immiscible gas               in     0.9438   0.8885  
+Polymer                      out    0.0000   0.0000  
+Surfactant polymer           in     0.7732   0.7260  
+ASP                          out    0.0000   0.0000  
+Low salinity overlay         in     1.0000   1.0000  
+Steam (drive or CSS)         out    0.0000   0.0000  
+Combustion / HPAI            out    0.0000   0.0000  
+rank correlation across aggregators (gated set): 1.0000
+shortlist:  CO2 miscible (WAG default);  Low salinity overlay;  Immiscible gas;
+
+--- S2 clay rich medium sand ---
+method                       gate   score    topsis  
+N2 / flue gas                out    0.0000   0.0000  
+HC miscible                  out    0.0000   0.0000  
+CO2 miscible (WAG default)   out    0.0000   0.0000  
+Immiscible gas               out    0.0000   0.0000  
+Polymer                      in     0.9381   0.8884  
+Surfactant polymer           out    0.0000   0.0000  
+ASP                          out    0.0000   0.0000  
+Low salinity overlay         in     0.8817   0.8325  
+Steam (drive or CSS)         out    0.0000   0.0000  
+Combustion / HPAI            in     0.4500   0.3609  
+rank correlation across aggregators (gated set): 1.0000
+shortlist:  Polymer;  Low salinity overlay;  Combustion / HPAI;
+
+--- S3 shallow heavy sand ---
+method                       gate   score    topsis  
+N2 / flue gas                out    0.0000   0.0000  
+HC miscible                  out    0.0000   0.0000  
+CO2 miscible (WAG default)   out    0.0000   0.0000  
+Immiscible gas               out    0.0000   0.0000  
+Polymer                      out    0.0000   0.0000  
+Surfactant polymer           out    0.0000   0.0000  
+ASP                          out    0.0000   0.0000  
+Low salinity overlay         out    0.0000   0.0000  
+Steam (drive or CSS)         in     1.0000   1.0000  
+Combustion / HPAI            out    0.0000   0.0000  
+rank correlation across aggregators (gated set): NaN
+shortlist:  Steam (drive or CSS);
+
+=== SENSITIVITY OF THE SCREENING RESULT, PROPERTIES +/-10% ===
+
+--- S1 deep light sand ---
+T      x1.098 (value 93.33): enter {}, leave {Surfactant polymer}, shortlist {CO2 miscible (WAG default); Low salinity overlay; Immiscible gas}
+depth  x1.055 (value 2743): enter {}, leave {Surfactant polymer}, shortlist {CO2 miscible (WAG default); Low salinity overlay; Immiscible gas}
+all properties together: 1024 combinations, 2 distinct sets of passing methods, original set in 256, original shortlist in 1024
+
+--- S2 clay rich medium sand ---
+so     x0.909 (value 0.5): enter {}, leave {Polymer; Combustion / HPAI}, shortlist {Low salinity overlay}
+depth  x0.914 (value 1371): enter {Steam (drive or CSS)}, leave {}, shortlist {Polymer; Low salinity overlay; Steam (drive or CSS)}
+all properties together: 1024 combinations, 4 distinct sets of passing methods, original set in 256, original shortlist in 384
+
+--- S3 shallow heavy sand ---
+no change for any single property
+all properties together: 1024 combinations, 1 distinct sets of passing methods, original set in 1024, original shortlist in 1024
+
+Saved: results/res_screening.mat

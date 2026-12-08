@@ -1,0 +1,31 @@
+
+=== EGG DESIGN SEARCH ===
+search best after [6 7 9 12 13] calls: [186.974 189.153 190.183 190.442 191.614] MUSD
+distinct designs in 13 calls: 12
+sample: best 191.725, min 176.477 MUSD, spread 8.37% of median; best minus search(13) 0.0582%
+proxy lead over search at those calls: [3.38 2.18 1.63 1.49 0.87] %
+surrogate vs proxy at 12: 0.159%; search vs surrogate at 9: 0.010%
+central slug and concentration, start [0.75 0.5 0.5 0.25 0] PV: [182.55 186.59 186.59 189.15 191.61] MUSD
+
+=== SPE10 DESIGN SEARCH ===
+improvement at call 4 through concentration
+improvement at call 6 through start
+improvement at call 9 through concentration
+improvement at call 11 through start
+improvement at call 14 through concentration
+distinct NPV values in 20 calls: 12
+sample best 3.3605 MUSD, spread 33.08% of median
+search best after [6 10 13 20] calls: [3.3947 3.4772 3.5736 3.7795] MUSD, lead [1.02 3.47 6.34 12.47] %
+
+=== POLYMER DESIGNS, FULL RESOLUTION ===
+nominal PV [0.5 1.2 2.4] | injected PV [0.288 0.834 1.261] | ratio [0.576 0.695 0.525] | mass t [820 1188 2246]
+waterflood injects 2.410 PV over the horizon
+
+=== POLYMER IN LOW SALINITY WATER ===
+components MUSD: revenue +34.712, injection water +1.813, produced water +6.184, polymer -4.947, desalination -1.106, total +36.656 (stored +36.656)
+water share 21.8%; injected 1.2969e+06 against 2.2896e+06 m3 (43.36% less, 1.365 PV); produced 61.50% less
+sum of separate increments 35.724 MUSD and 12.808% OOIP; excess 0.932 MUSD; desalination saved 0.725 MUSD
+reference ended at day 3330: its NPV rises by 0.0469 MUSD, increment becomes 36.609 MUSD
+
+average oil saturation of the reference below 0.50 from day 960; 0.378 at the end
+Saved: results/res_revision.mat

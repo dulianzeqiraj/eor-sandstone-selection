@@ -1,26 +1,16 @@
 function fig2_cascade()
-%FIG2_CASCADE  The sandstone cascade as a decision tree.
+%FIG2_CASCADE  Order of evaluation of the methods (Fig. 3 of the paper).
 %
-%   Figure 2 is the article's answer to the operator's question, drawn so it
-%   can be followed without the text: enter at the top with the property
-%   vector, branch on viscosity, then on the pressure window, and arrive at
-%   an ordered shortlist.
+%   From the reservoir property set to a shortlist of at most three
+%   methods: the waterflood first, then oil viscosity, then the pressure
+%   available for miscibility. The first branch carries no number,
+%   because the catalog compares memberships there and applies no single
+%   cut. The scale behind it, 1,000 cp, is where the steam entry of
+%   eor_catalog.m reaches full membership on viscosity.
 %
-%   Redrawn September 2026. Every box in the previous version was given a
-%   width by hand and had its label centred inside it, so six labels ran out
-%   past their own borders and the gas and chemical boxes overprinted each
-%   other in the middle of the figure. The thermal branch also reached the
-%   shortlist along a diagonal that cut through the rest of the tree. Here
-%   fig_box measures each label and draws the box around it, the thermal
-%   branch runs down the left margin and turns, and the layout is checked
-%   for overlap before the file is written.
-%
-%   The first branch carries no number. Section 5.3 argues that it is a
-%   comparison and not a threshold, so a cut drawn on the arrows would be a
-%   lookup the text declines to make; the labels state the comparison
-%   instead. The scale behind it, 1,000 cp, is where the steam entry of
-%   eor_catalog.m reaches full suitability on viscosity, and it is the
-%   caption that says so.
+%   fig_box measures each label and draws the box around it, and the
+%   layout is checked for overlap before the file is written.
+
 
 THERM_WAY = 'beyond polymer';
 CHEM_WAY  = 'within polymer';
@@ -31,38 +21,37 @@ ax = axes('Position', [0.02 0.02 0.96 0.96]); hold(ax, 'on');
 % The data limits must be fixed BEFORE anything is drawn. Text Extent is
 % reported in data units, so an axes still autoscaling returns a different
 % width for the same string every time a new object changes the limits,
-% and fig_box then measures each box in a different currency. That is what
-% collapsed every box after the first on the first attempt at this redraw.
+% and fig_box would then measure each box on a different scale.
 axis(ax, [0 1 0 1]); axis(ax, 'off');
 set(ax, 'XLimMode', 'manual', 'YLimMode', 'manual');
 
 dark = [0.20 0.20 0.20];
 B = struct();
 
-B.entry = fig_box(0.50, 0.950, '', {'reservoir property vector'}, S.col(1,:), S, ...
+B.entry = fig_box(0.50, 0.950, '', {'reservoir property set'}, S.col(1,:), S, ...
                   'fill', 0.10, 'fsTitle', S.fs);
-B.zero  = fig_box(0.50, 0.860, '', {'step zero: optimize the waterflood first'}, ...
+B.zero  = fig_box(0.50, 0.860, '', {'first: evaluate the waterflood'}, ...
                   S.grey, S, 'fill', 0.0, 'textcol', [0.3 0.3 0.3]);
 B.visc  = fig_box(0.50, 0.762, '', {'oil viscosity at reservoir temperature'}, ...
                   dark, S, 'fill', 0.0);
 
-B.therm = fig_box(0.165, 0.590, 'thermal ladder', ...
-                  {'CSS, steam drive, SAGD'; 'combustion where steam'; ...
+B.therm = fig_box(0.165, 0.590, 'thermal methods', ...
+                  {'steam'; 'combustion where steam'; ...
                    'cannot deliver the heat'; 'screened, not simulated'}, ...
                   S.col(5,:), S, 'fill', 0.07);
 B.press = fig_box(0.690, 0.605, '', {'reservoir pressure against MMP'}, ...
                   dark, S, 'fill', 0.0);
 
-B.gas   = fig_box(0.550, 0.405, 'gas leads', ...
-                  {'miscible gas'; 'WAG by default'; 'foam on override'}, ...
+B.gas   = fig_box(0.550, 0.405, 'gas methods', ...
+                  {'miscible gas'; 'immiscible gas'; 'screened, not simulated'}, ...
                   S.col(1,:), S, 'fill', 0.08, 'minw', 0.235);
-B.chem  = fig_box(0.835, 0.405, 'chemical leads', ...
-                  {'polymer first'; 'then surfactant'; 'ASP through its gates'; ...
-                   'low salinity overlay'}, ...
+B.chem  = fig_box(0.835, 0.405, 'chemical methods', ...
+                  {'polymer first'; 'then surfactant'; 'ASP if water allows'; ...
+                   'low-salinity water'}, ...
                   S.col(2,:), S, 'fill', 0.08, 'minw', 0.235);
 
 B.order = fig_box(0.690, 0.215, '', ...
-                  {'conformance before displacement efficiency'}, ...
+                  {'mobility control before lower interfacial tension'}, ...
                   S.col(4,:), S, 'fill', 0.08);
 B.exit  = fig_box(0.500, 0.070, '', ...
                   {'shortlist of at most three, to simulation'}, ...
@@ -91,7 +80,7 @@ yE = B.exit(2) + B.exit(4)/2;
 line([xL xL], [B.therm(2) yE], 'Color', S.grey, 'LineWidth', 0.9);
 fig_arrow([xL yE], [B.exit(1) - 0.004, yE], S);
 
-% overlap is the failure this redraw exists to end, so it is checked
+% check for overlap
 names = fieldnames(B);
 for i = 1:numel(names)
     for j = i+1:numel(names)

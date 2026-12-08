@@ -6,7 +6,7 @@ function diag_spe10_poly()
 %   property for this class: the Egg runs use the generic class, where the
 %   multiplier decorates Viscosity itself; the legacy polymer class may
 %   apply it in the mobility instead. This prints both, plus the state
-%   function groupings, and decides which of the two stories is true.
+%   function groupings, to show which of the two applies.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);

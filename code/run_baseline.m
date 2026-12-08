@@ -8,10 +8,11 @@ function run_baseline()
 %   in the well list, because that ordering is the test suite's choice and
 %   nothing downstream should depend on it.
 %
-%   This is the reference schedule, not the optimized baseline of the
-%   article's protocol. The optimizer of a later stage starts from what this
-%   run saves, and the article's incremental claims are measured against the
-%   optimized flood, exactly as Section 6 of the manuscript states.
+%   This is the reference schedule with equal injection rates. A
+%   reallocation of the rates between the injectors was tested by
+%   run_baseline_diag.m and changed the oil recovery by 0.02 percent
+%   (Section 5.2 of the paper), so the equal-rate waterflood is the
+%   reference of every case.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);

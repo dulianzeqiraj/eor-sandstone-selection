@@ -1,7 +1,7 @@
 function spe10_ctx_facts()
 %SPE10_CTX_FACTS  Freeze the sector's own descriptive numbers for the verifier.
 %
-%   Section 9.6 prints facts about the stress sector itself, not about the
+%   Sections 3.1 and 4.3 of the paper state facts about the sector itself, not about the
 %   two routes: cell count, permeability contrast, injected pore volumes,
 %   the layer window. Those come from spe10_ctx, which takes minutes to
 %   build, so the verifier must not rebuild it on every run. This stores

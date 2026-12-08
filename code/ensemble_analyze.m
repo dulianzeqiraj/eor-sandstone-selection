@@ -1,12 +1,11 @@
 function ensemble_analyze()
-%ENSEMBLE_ANALYZE  Collect the member results into the protocol's bands.
+%ENSEMBLE_ANALYZE  Collect the member results into ranges.
 %
 %   Reads every results/res_ens_r*.mat plus the base realization's stored
-%   results, and prints the band table the manuscript's Section 9.5 owes:
+%   results, and prints the table of ranges of Section 5.5 of the paper:
 %   minimum, median and maximum of the low salinity and combination
 %   increments across members, with the base realization marked. Saves
-%   res_ensemble.mat for the verifier claims that will be registered once
-%   these numbers enter the text. Prints, never writes into the manuscript.
+%   res_ensemble.mat, which verify_r1.m reads.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);

@@ -9,7 +9,7 @@ function B = fig_box(xc, yc, ttl, lines, col, S, varargin)
 %   This exists because MATLAB text does not wrap and does not report its
 %   width until it is drawn. The old figures picked a box width by hand and
 %   centred a string in it, so any string wider than the guess hung outside
-%   the box on both sides. Every overflow in Figures 1 and 2 was that.
+%   the box on both sides.
 %
 %   Name value options: 'fs' body size, 'fsTitle' title size, 'fill' tint
 %   fraction toward the colour (0 is white), 'pad' padding in axes units,

@@ -1,18 +1,18 @@
 function run_amortize_lib(useParallel)
 %RUN_AMORTIZE_LIB  Rebuild the Latin hypercube library so it can be re scored.
 %
-%   The amortization account of Section 8.3 found the released package's
-%   defect: coarse_eval stored the value of every call but not the rate
+%   The repricing exercise of Supplementary Section S-2 found a defect of the
+%   first release: coarse_eval stored the value of every call but not the rate
 %   trajectory that produced it, so a question with a different price deck
 %   cost the sampling route a full rebuild instead of nothing. coarse_eval
 %   now stores the trajectory. This driver pays that rebuild once, on the
 %   same ten designs of res_lhs.mat, and writes res_amortize_lib.mat holding
 %   each design's trajectory beside its value.
 %
-%   Two things are checked while paying it, both worth having:
+%   Two things are checked on the way:
 %     1. determinism, each rebuilt value against the value stored in
 %        res_lhs.mat from the original run;
-%     2. the library's answer to every registered question, re scored from
+%     2. the library's answer to each question of the repricing, re scored from
 %        the fresh trajectories at no further simulator cost.
 %
 %   Cost, from the stored wall clocks of the original library: about half an

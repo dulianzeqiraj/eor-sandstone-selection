@@ -1,5 +1,5 @@
 function [mu, sd] = mlp_predict(net, X)
-%MLP_PREDICT  Ensemble mean and spread of the surrogate of Section 8.2.
+%MLP_PREDICT  Ensemble mean and spread of the surrogate of Section 4.2.
 
 Z = (X - net.mx) ./ net.sx;
 P = zeros(size(X,1), net.nNet);

@@ -2,10 +2,8 @@ function nls = get_nls()
 %GET_NLS  The nonlinear solver every verification run uses.
 %
 %   Relaxation is always on, it is what carries the polymer fronts. CPR with
-%   AMGCL is added when, and only when, probe_linsolver has certified it on
-%   this machine by actually running it and saving the verdict; the choice
-%   is therefore a measurement, never an assumption about installed
-%   binaries.
+%   AMGCL is added only when probe_linsolver has run it on this machine and
+%   saved the result.
 
 root = fileparts(fileparts(fileparts(mfilename('fullpath'))));
 f = fullfile(root, 'results', 'res_linsolver.mat');

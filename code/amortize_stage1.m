@@ -1,8 +1,9 @@
 function amortize_stage1()
 %AMORTIZE_STAGE1  The amortization account, everything computable without a simulator.
 %
-%   The three re asked questions of amortization_design.md, answered for
-%   every route that can answer them from stored data alone:
+%   The three questions of the repricing exercise (Supplementary Section
+%   S-2 of the paper), answered for every route that can answer them from
+%   stored data alone:
 %
 %     Q2  oil 70 -> 50 USD/bbl
 %     Q3  produced water handling 1.50 -> 3.00 USD/bbl
@@ -14,7 +15,7 @@ function amortize_stage1()
 %   answers Q4 for free from the stored designs, and cannot answer Q2 or Q3
 %   without trajectories it never stored. The direct route cannot answer any
 %   of them without a new search. Every count printed here is a count of
-%   simulator calls, the currency of Section 8.3.
+%   simulator calls, as in Supplementary Section S-2 of the paper.
 %
 %   No MRST model is built and nothing is simulated: this runs in seconds.
 
@@ -35,7 +36,7 @@ LH = load(fullfile(here, 'results', 'res_lhs.mat'));
 DT = load(fullfile(here, 'results', 'res_direct.mat'));
 Bd = load(fullfile(here, 'results', 'res_budget.mat'));      Bd = Bd.R;
 
-% ---- the questions: Q1 as the baseline, then the three registered --------
+% ---- the questions: Q1 as the baseline, then Q2 to Q4 --------------------
 Q = struct('name', {}, 'E', {}, 'ub', {}, 'deckMoved', {});
 Q(1) = struct('name', 'Q1 the question already answered', ...
               'E', E0, 'ub', ub, 'deckMoved', false);
@@ -48,8 +49,8 @@ Q(3) = struct('name', 'Q3 produced water 1.50 to 3.00 USD/bbl', ...
 Q(4) = struct('name', 'Q4 slug bound 2.4 to 1.2 PV', ...
               'E', E0, 'ub', [1.2, ub(2), ub(3)], 'deckMoved', false);
 
-% every design the package has already put through the coarse evaluator, so
-% rule 1 of the registration can be applied instead of assumed
+% every design already run through the coarse evaluator: a design that was
+% already run costs no new call
 LEDX = ledgerDesigns(here);
 fprintf('designs already evaluated by the coarse evaluator: %d\n', size(LEDX,1));
 
@@ -147,7 +148,7 @@ tf = any(all(abs(X - u) < 1e-6, 2));
 end
 
 function [nom, sc] = proxyRank(pxy, P, E, lb, ub)
-%PROXYRANK  The proxy route's ranking, verbatim from run_budget_experiment,
+%PROXYRANK  The ranking of the proxy route,
 %   with the deck and the box as arguments so a new question can be asked.
 slugs = linspace(lb(1), ub(1), 24);
 concs = linspace(lb(2), ub(2), 8);

@@ -5,7 +5,7 @@ function probe_eval_determinism()
 %   evaluator, the same context and the same code, and returned values up to
 %   one percent away from the originals. coarse_eval documents itself as
 %   deterministic, so one of two things is true and they have very different
-%   consequences for Section 9.4:
+%   consequences for Section 4.2 of the paper:
 %
 %     A. the evaluator is not deterministic at all, and every margin in
 %        Table 8 smaller than a percent is noise;

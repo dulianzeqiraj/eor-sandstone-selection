@@ -1,17 +1,17 @@
 function spe10_analyze()
-%SPE10_ANALYZE  The stress verdict on the two replayed findings.
+%SPE10_ANALYZE  Random sample against pattern search on the SPE10 sector.
 %
-%   Reads res_spe10_lhs.mat and res_spe10_direct.mat and answers, in print:
+%   Reads res_spe10_lhs.mat and res_spe10_direct.mat and prints:
 %
-%   1. Does the flat ridge survive? The Egg verdict was that the ten design
-%      library contained a better design than the search found. Here the
-%      same comparison is printed for the sector, with the budget curve of
-%      the search read off its trace at 6, 9, 12 and 20 calls.
-%   2. Does the search still leave the start time to last? The trace shows
-%      when each coordinate first moved the incumbent.
+%   1. The best of the 10 sampled designs and the best design of the search
+%      after 6, 10, 13 and 20 calls (Table 9 of the paper).
+%   2. The calls at which the search improved its best design, and the
+%      design variable changed by each. An improvement is strict: a call
+%      that returns the value of the current best design is a repeat and is
+%      not counted. The first release of this script counted such ties as
+%      improvements, which a reviewer of the paper pointed out.
 %
-%   Prints and saves res_spe10.mat; never writes into the manuscript. The
-%   numbers enter the text only through claims registered in the verifiers.
+%   Saves res_spe10.mat.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);
@@ -22,54 +22,62 @@ assert(exist(fLHS, 'file') == 2 && exist(fDIR, 'file') == 2, ...
        'spe10_analyze: run run_spe10_budget first');
 LH = load(fLHS);
 D  = load(fDIR);
+J = [D.trace.J]';
+U = reshape([D.trace.u], 3, [])';
 
-fprintf('=== SPE10 SECTOR: THE STRESS VERDICT ===\n');
-fprintf('library best   : %.4f MUSD (design %s)\n', ...
+fprintf('=== SPE10 SECTOR: RANDOM SAMPLE AND PATTERN SEARCH ===\n');
+fprintf('sample best    : %.4f MUSD (design %s)\n', ...
         max(LH.Y)/1e6, mat2str(LH.X(LH.Y == max(LH.Y), :), 4));
 fprintf('search best    : %.4f MUSD at %s after %d calls\n', ...
         D.best.J/1e6, mat2str(D.best.u, 4), numel(D.trace));
 
-budgets = [6, 9, 12, numel(D.trace)];
-fprintf('\nbudget curve of the search (incumbent at B calls):\n');
-for b = budgets
-    if b <= numel(D.trace)
-        fprintf('  B %2d : %.4f MUSD\n', b, D.trace(b).best/1e6);
-    end
+calls = [6, 10, 13, numel(D.trace)];
+fprintf('\nbest design of the search after B calls:\n');
+searchBest = nan(size(calls));
+for i = 1:numel(calls)
+    searchBest(i) = max(J(1:calls(i)));
+    fprintf('  B %2d : %.4f MUSD, %+.2f%% against the sample best\n', calls(i), ...
+            searchBest(i)/1e6, 100*(searchBest(i) - max(LH.Y))/max(LH.Y));
 end
 
-flat = max(LH.Y) > D.best.J;
-if flat
-    fprintf('\nFLAT RIDGE SURVIVES: the unoptimized library beats the search here too\n');
-else
-    fprintf('\nFLAT RIDGE DOES NOT SURVIVE: the search beats the library on this geology\n');
-end
-
-% when did each coordinate first move the incumbent
-u0 = D.trace(1).u;
-moved = nan(1, 3);
-for k = 2:numel(D.trace)
-    if D.trace(k).J >= D.trace(k).best   % this call set the incumbent
-        d = find(abs(D.trace(k).u - u0) > 1e-12, 1);
-        if ~isempty(d) && isnan(moved(d)), moved(d) = k; end
-        u0 = D.trace(k).u;
+% calls that improved the best design, strictly, and the variable changed
+names = {'slug', 'concentration', 'start'};
+best = -Inf; ub = [];
+moves = struct('call', {}, 'variable', {});
+for k = 1:numel(J)
+    if J(k) > best
+        if ~isempty(ub)
+            ch = find(abs(U(k,:) - ub) > 1e-12);
+            for c = ch, moves(end+1) = struct('call', k, 'variable', names{c}); end %#ok<AGROW>
+        end
+        best = J(k); ub = U(k,:);
     end
 end
-names = {'slug', 'concentration', 'start time'};
-fprintf('\nfirst call at which each coordinate moved the incumbent:\n');
+fprintf('\ncalls that improved the best design:\n');
+for i = 1:numel(moves)
+    fprintf('  call %2d through %s\n', moves(i).call, moves(i).variable);
+end
+first = nan(1, 3);
 for d = 1:3
-    if isnan(moved(d))
-        fprintf('  %-14s never\n', names{d});
+    i = find(strcmp({moves.variable}, names{d}), 1);
+    if isempty(i)
+        fprintf('  %-14s never improved the best design\n', names{d});
     else
-        fprintf('  %-14s call %d\n', names{d}, moved(d));
+        first(d) = moves(i).call;
     end
 end
+fprintf('distinct values among the %d calls: %d\n', numel(J), numel(unique(J)));
 
 R = struct();
 R.X = LH.X; R.Y = LH.Y;
 R.trace = D.trace; R.best = D.best;
-R.libraryBest = max(LH.Y);
-R.flatRidgeSurvives = flat;
-R.firstMove = moved;
+R.sampleBest = max(LH.Y);
+R.calls = calls;
+R.searchBest = searchBest;
+R.sampleAboveSearch = max(LH.Y) > D.best.J;
+R.moves = moves;
+R.firstImprovement = first;
+R.nDistinctValues = numel(unique(J));
 save(fullfile(here, 'results', 'res_spe10.mat'), '-v7', 'R');
 fprintf('\nSaved: results/res_spe10.mat\n');
 end

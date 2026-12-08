@@ -1,19 +1,18 @@
 function [J, Np, info] = coarse_eval(u, ctx, tag)
-%COARSE_EVAL  One simulator call, the currency of the budget experiment.
+%COARSE_EVAL  One simulator call of the budget experiment.
 %
 %   [J, Np] = coarse_eval(u, ctx, tag) simulates the polymer design u and
 %   returns the discounted value under the declared deck and the produced
 %   oil. Every call is appended to the ledger with its design, its
 %   objective, its wall time and the tag of the route that made it, so the
-%   budget accounting of Section 8.3 is an audit trail rather than a
-%   promise. The evaluator is deterministic.
+%   call counts of Section 4.2 can be checked from the ledger. The evaluator is deterministic.
 %
 %   TIME RESOLUTION AND THE DESIGN BOX. The schedule is uniform, and a
 %   control switch therefore lands on a step boundary only to within one
 %   step. A design adapted schedule was tried, with boundaries placed
 %   exactly at the switches, and abandoned: it produced degenerate segments
-%   the solver could not carry. The honest fix is a restriction rather than
-%   a silent approximation, so the smallest slug in the design box lasts
+%   the solver could not carry. The design box was restricted instead: the
+%   smallest slug in it lasts
 %   several steps and every design the search can propose is resolved by
 %   the evaluator that judges it.
 
@@ -58,7 +57,7 @@ J = npv_from_rates(cumsum(dt), qo, qwi, qw, mPoly, ctx.E);
 % The rate trajectories are stored, not just the scalars they produced. A
 % value under a different price deck is a function of the trajectory, so a
 % package that stores only J makes every re scoring a re simulation; the
-% amortization account of Section 8.3 measures exactly that cost, and this
+% repricing exercise of Supplementary Section S-2 measures that cost, and this
 % field is what lets a later question be answered without paying it again.
 % Added 14 August 2026; calls stored before that date carry only the scalars.
 info = struct('u', u(:)', 'J', J, 'Np', Np, 'poly_kg', sum(mPoly .* dt), ...

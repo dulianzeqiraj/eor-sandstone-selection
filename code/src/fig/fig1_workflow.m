@@ -1,21 +1,11 @@
 function fig1_workflow()
-%FIG1_WORKFLOW  The three layer workflow of the article.
+%FIG1_WORKFLOW  Structure of the workflow (Fig. 1 of the paper).
 %
-%   Figure 1 has one job: show that the layers hand over to each other and
-%   that each hand off narrows what the next layer must do. The narrowing is
-%   carried by the counts printed under each box, every one of them read off
-%   a table of the article: the inventory is the thirteen rows of Table 3,
-%   the shortlist is the four campaigns of Section 6, the verified designs
-%   are the five rows of Table 7, and the routes are the three columns of
-%   Table 8.
-%
-%   Redrawn September 2026. The previous version asked rectangle() for a
-%   translucent fill, which the print path ignores, so the boxes came out
-%   fully saturated with dark text on top of them and the layer titles were
-%   invisible because they were drawn in the fill colour. It also sized the
-%   boxes by hand, so two labels hung outside their box. Both are fixed at
-%   the source: fig_box measures the text and draws the box around it, and
-%   fig_style computes an explicit light tint instead of asking for alpha.
+%   Three boxes: the screening layer, the simulation layer and the
+%   design-search experiment, with what each one passes to the next.
+%   fig_box measures each label and draws the box around it, and
+%   fig_style computes a light tint for the fill.
+
 
 S = fig_style();
 fh = fig_start(S.wFull, 58);
@@ -23,19 +13,18 @@ ax = axes('Position', [0.02 0.02 0.96 0.96]); hold(ax, 'on');
 % The data limits must be fixed BEFORE anything is drawn. Text Extent is
 % reported in data units, so an axes still autoscaling returns a different
 % width for the same string every time a new object changes the limits,
-% and fig_box then measures each box in a different currency. That is what
-% collapsed every box after the first on the first attempt at this redraw.
+% and fig_box would then measure each box on a different scale.
 axis(ax, [0 1 0 1]); axis(ax, 'off');
 set(ax, 'XLimMode', 'manual', 'YLimMode', 'manual');
 
 lay = struct( ...
-  'title', {'Selection', 'Simulation', 'Surrogates'}, ...
-  'sub',   {{'gates, then scores'; 'AHP, TOPSIS check'}, ...
-            {'shortlist, one budget'; 'null test per claim'}, ...
-            {'search the cheap model'; 'verify every optimum'}}, ...
-  'flow',  {'13 methods \rightarrow 4 campaigns', ...
-            '4 campaigns \rightarrow 5 designs', ...
-            '3 routes \rightarrow 3 budgets'});
+  'title', {'Screening', 'Simulation', 'Design search'}, ...
+  'sub',   {{'criteria, then scores'; 'AHP weights, TOPSIS'}, ...
+            {'one waterflood reference'; 'same wells and limits'}, ...
+            {'coarse 23-step model'; 'every design simulated'}}, ...
+  'flow',  {'10 methods scored', ...
+            '3 compared, 1 attempted', ...
+            '4 search methods, calls counted'});
 
 xc = [0.18 0.50 0.82];
 yc = 0.66;
@@ -55,12 +44,11 @@ end
 
 % the verification harness underneath, touching all three
 fig_box(0.50, 0.14, '', ...
-        {'closed loop verification: every printed number read back from the stored run'}, ...
+        {'reported numbers checked against the stored results'}, ...
         S.grey, S, 'fill', 0.0, 'dash', true, 'textcol', [0.3 0.3 0.3], ...
         'lwd', 0.9, 'pad', 0.016);
 
-% a box that has grown past its neighbour is the failure this redraw is
-% meant to end, so it is reported rather than left for the eye
+% report a box that overlaps its neighbour
 for k = 1:2
     if B(k,1) + B(k,3) >= B(k+1,1)
         fprintf('  WARNING fig1: box %d overlaps box %d, shorten a label\n', ...

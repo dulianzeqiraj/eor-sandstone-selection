@@ -1,24 +1,16 @@
 function run_spe10_budget(useParallel)
-%RUN_SPE10_BUDGET  The two stressed findings, replayed on the SPE10 sector.
+%RUN_SPE10_BUDGET  Random sample and pattern search on the SPE10 sector.
 %
-%   The Egg budget experiment produced two findings this driver puts at
-%   risk on channelized heterogeneity:
-%
-%     1. the flat ridge: ten Latin hypercube designs contained a better
-%        design than the pattern search found;
-%     2. the search order: the pattern search left the start time
-%        coordinate to last.
-%
-%   So the driver replays exactly two routes through the SAME coarse_eval
-%   currency on the spe10_ctx sector: the ten design Latin hypercube with
-%   the Egg experiment's own seed and generator, and the same compass
-%   search from the box centre to the same largest budget. Both are copied
-%   from run_budget_data.m call for call, only the context differs. The
-%   learned surrogate route is deliberately absent: its crossover claim is
-%   a budget statement the Egg already bounded, and its training purchase
-%   would double this cost. The proxy route is absent because
-%   bl_proxy_setup() is Egg wired; the wiring probe says so and the
-%   analysis stage treats the comparison as two route.
+%   Repeats two of the search methods of the Egg experiment on the
+%   spe10_ctx sector, with the same coarse_eval accounting: the sample of
+%   ten Latin hypercube designs, with the seed and generator of the Egg
+%   experiment, and a compass search from the centre of the design space,
+%   capped at 20 calls. The search here is the sequential variant, which
+%   accepts the first improving design in each coordinate direction; the
+%   Egg search (budget_plan.m) evaluates a complete round and accepts the
+%   best. Section 4.3 of the paper states this difference. The surrogate
+%   and the proxy were not run on the sector; bl_proxy_setup() is written
+%   for the Egg model.
 %
 %   Cost, scaled from the Egg coarse runs by cell count: on the order of
 %   an hour per call, 10 + 20 calls, so near 30 hours serial; the Latin
@@ -45,7 +37,7 @@ fLHS = fullfile(here, 'results', 'res_spe10_lhs.mat');
 if exist(fLHS, 'file')
     fprintf('stage 1 present, skipping\n');
 else
-    rng(42);                          % run_budget_data.m uses rng(42)
+    rng(42);                          % the Egg sample uses rng(42) too
     Xn = lhsdesign_local(N_LHS, 3);
     X = ctx.lb + Xn .* (ctx.ub - ctx.lb);
     Y = zeros(N_LHS, 1);
@@ -62,7 +54,7 @@ else
     fprintf('LHS library saved: %d designs, best J %.4f MUSD\n', N_LHS, max(Y)/1e6);
 end
 
-% ---- stage 2: the compass search, run_budget_data.m verbatim --------------
+% ---- stage 2: the compass search, sequential variant ----------------------
 fDIR = fullfile(here, 'results', 'res_spe10_direct.mat');
 if exist(fDIR, 'file')
     fprintf('stage 2 present, skipping\n');
@@ -111,7 +103,7 @@ end
 
 % ==========================================================================
 function X = lhsdesign_local(n, d)
-% run_budget_data.m's own generator, verbatim, so rng(42) reproduces:
+% the generator of budget_plan.m, so rng(42) reproduces:
 % one stratified sample per interval per dimension, permuted independently.
 X = zeros(n, d);
 for j = 1:d

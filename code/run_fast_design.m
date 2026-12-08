@@ -1,7 +1,7 @@
 function run_fast_design()
 %RUN_FAST_DESIGN  The five minute loop: proxy search, one verification.
 %
-%   The workflow the article's Section 8 calls the physics proxy route, made
+%   The reduced-physics proxy of Section 4.2 of the paper, made
 %   operational:
 %
 %     1. build or load the proxy            (seconds, one pressure solve)
@@ -9,7 +9,7 @@ function run_fast_design()
 %        full resolution run already stored
 %     3. sweep the whole design space       (milliseconds per design)
 %     4. print the ranked candidates and the proxy's own error against the
-%        stored full runs, so its trustworthiness is measured, not assumed
+%        stored full runs, so that its error is known
 %
 %   The proxy never reports a result. The design it ranks first is the one
 %   to pass to run_polymer or its siblings for the single full resolution

@@ -1,19 +1,19 @@
 function run_amortize_q4()
 %RUN_AMORTIZE_Q4  The proxy route's three nominees under the narrowed box.
 %
-%   Q4 of amortization_design.md halves the slug bound, so the proxy route
+%   Q4 of the repricing halves the slug bound, so the proxy route
 %   re ranks inside the smaller box and nominates three designs none of
-%   which the study had evaluated. Section 8.3 counts only verified answers,
-%   so these are the three calls the account says that question costs, and
-%   this driver pays them.
+%   which the study had evaluated. Supplementary Section S-2 counts only simulated values,
+%   so these are the three calls that question costs, and this
+%   driver runs them.
 %
-%   SERIAL, and that is the point. The determinism probe measured the
+%   The calls run serially. The determinism probe measured the
 %   evaluator as exact within an execution configuration and different by up
 %   to one percent across configurations, and the original library and
 %   direct search were serial. These calls therefore run serially too, so
 %   the Q4 numbers can be compared with the stored library without carrying
 %   a configuration difference into the comparison. Three calls, about an
-%   hour serial, which is the price of a comparison that means something.
+%   hour.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);

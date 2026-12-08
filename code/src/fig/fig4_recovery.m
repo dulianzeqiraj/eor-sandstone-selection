@@ -1,16 +1,10 @@
 function fig4_recovery()
-%FIG4_RECOVERY  Recovery and water cut through time, by method.
+%FIG4_RECOVERY  Recovery and water cut over time (Fig. 4 of the paper).
 %
-%   Figure 4 shows what the single numbers of Table 7 cannot: when each
-%   method acts. The polymer bank arrives late and lifts the tail, the
-%   dilution acts from the first pore volume, and the combination inherits
-%   both timings. The water cut panel underneath is the operator's own
-%   diagnostic and shows the same story from the facility's side.
-%
-%   The trajectories are the stored rate histories of the verified runs.
-%
-%   September 2026: sized to the SPE full page width and relettered to the
-%   SPE rule, axis titles in 8 point bold with the unit in parentheses.
+%   Reference waterflood, low-salinity waterflooding, and polymer in
+%   low-salinity water on the base realization, from the rate histories
+%   stored in res_lowsal.mat and res_combo.mat.
+
 
 S = fig_style();
 here = fileparts(fileparts(fileparts(mfilename('fullpath'))));
@@ -23,7 +17,7 @@ OOIP = L.OOIP;
 
 t = cumsum(L.dt) / day / 365.25;
 cases = { 'waterflood baseline',        L.qoNull, L.qwNull, S.col(1,:); ...
-          'low salinity',               L.qoLS,   L.qwLS,   S.col(3,:); ...
+          'low-salinity',               L.qoLS,   L.qwLS,   S.col(3,:); ...
           'polymer in low salinity',    C.qo,     C.qw,     S.col(4,:) };
 
 fh = fig_start(S.wFull, 82);

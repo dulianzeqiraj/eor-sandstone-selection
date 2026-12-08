@@ -1,20 +1,10 @@
 function fig3_membership()
-%FIG3_MEMBERSHIP  A gate and a graded membership on the same axis.
+%FIG3_MEMBERSHIP  Threshold criterion and graded membership (Fig. 2 of the paper).
 %
-%   Figure 3 makes the difference between the two visible on one property,
-%   temperature against the polymer window. The gate is the cliff the
-%   classical screens impose; the membership is the slope the graded layer
-%   replaces it with. The curves are the ones the released catalog actually
-%   uses, read from eor_catalog rather than redrawn by hand, so the figure
-%   cannot drift from the code.
-%
-%   Redrawn September 2026 at the SPE single column width. Two things were
-%   wrong in the shipped version and both were clipping: a shoulder label
-%   was drawn at its own temperature even when that temperature lay outside
-%   the axis, so "x_0 = 0" hung off the left edge of the canvas, and the
-%   annotation for the 96 degree case ran off the right edge and lost its
-%   last word. Labels are now placed only where there is room for them, and
-%   the annotation is anchored inside the axes and checked.
+%   Drawn for the temperature criterion of polymer flooding. The limits of
+%   the membership are read from eor_catalog, so the figure follows the
+%   code. The threshold is 93.3 C (200 F), Table 3 of Taber et al. (1997a).
+
 
 S = fig_style();
 C = eor_catalog();
@@ -25,15 +15,16 @@ t = C.methods(ip).memb.T;          % [x0 x1 x2 x3] on temperature
 xLo = 20; xHi = 140;
 T = linspace(xLo, xHi, 601)';
 mu = arrayfun(@(x) trap(t, x), T);
-g = double(T <= t(4));
+Tgate = 93.3;                      % 200 F, Table 3 of Taber et al. (1997a)
+g = double(T <= Tgate);
 
 fh = fig_start(S.wCol, 62);
 ax = axes('Position', [0.185 0.215 0.775 0.745]); hold(ax, 'on');
 
 plot(T, g, '-', 'Color', S.grey, 'LineWidth', S.lw, ...
-     'DisplayName', 'classical gate');
+     'DisplayName', 'threshold');
 plot(T, mu, '-', 'Color', S.col(2,:), 'LineWidth', S.lw + 0.4, ...
-     'DisplayName', 'graded membership');
+     'DisplayName', 'membership');
 
 % the shoulders, named, but only the ones the axis actually shows
 sh = {'x_0', 'x_1', 'x_2', 'x_3'};
@@ -51,16 +42,16 @@ end
 Tc = 90; yc = trap(t, Tc);
 plot(Tc, yc, 'o', 'MarkerSize', 4, 'MarkerFaceColor', S.col(2,:), ...
      'MarkerEdgeColor', 'none', 'HandleVisibility', 'off');
-if Tc <= t(4)
-    verdict = 'the gate still passes it';
+if Tc <= Tgate
+    verdict = 'the criterion still passes it';
 else
-    verdict = 'the gate rejects it';
+    verdict = 'the criterion rejects it';
 end
-lab = {sprintf('%d %sC: %s,', Tc, char(176), verdict); ...
-       sprintf('the membership scores %.2f', yc)};
+lab = {sprintf('at %d %sC: passes,', Tc, char(176)); ...
+       sprintf('membership %.2f', yc)};
 % no leader: it crossed the membership curve, and an unparented line also
 % walks into the legend as "data1"
-xa = 0.50*xLo + 0.50*xHi;
+xa = 98;
 ya = 0.80;
 text(xa, ya, lab, 'FontSize', S.fsSmall, 'Color', [0.25 0.25 0.25], ...
      'HorizontalAlignment', 'left', 'VerticalAlignment', 'middle');
@@ -71,7 +62,7 @@ ylim([-0.14 1.10]); xlim([xLo xHi]);
 yticks(0:0.25:1);
 legend('Location', 'west');   % southwest sat on the membership tail
 
-% an annotation that leaves the axes is the failure this redraw ends
+% check that no annotation leaves the axes
 h = setdiff(findall(ax, 'Type', 'text'), ...
             [get(ax,'XLabel') get(ax,'YLabel') get(ax,'Title')]);
 for k = 1:numel(h)

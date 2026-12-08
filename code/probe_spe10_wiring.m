@@ -1,14 +1,14 @@
 function probe_spe10_wiring()
 %PROBE_SPE10_WIRING  The cheap gate before any long SPE10 run.
 %
-%   Three questions, answered in minutes and printed rather than assumed:
+%   Three questions, answered in minutes:
 %
 %   1. Does the SPE10 rock dataset exist locally? getSPE10rock needs the
 %      module's .mat data; if it is missing this probe says so and stops,
 %      instead of a long run failing an hour in.
 %   2. What does the sector actually contain? Cells, wells, pore volume,
-%      permeability contrast, all printed, because the manuscript's own TBD
-%      note demands the layer selection be documented, not implied.
+%      permeability contrast, all printed, so that the choice of
+%      layers is on record.
 %   3. Does the polymer coupling reach the physics on this grid, and do
 %      three coarse steps converge? The same live path check the Egg combo
 %      run performs, then a three step truncated simulation.
@@ -61,7 +61,7 @@ fprintf('injected volume over horizon: %.2f PV (Egg protocol runs 2.41)\n', ...
 % The legacy OilWaterPolymerModel applies muWMult inside the equation
 % assembly (getFluxAndPropsWaterPolymer_BO), not in the Viscosity state
 % function, so a getProps based check reads 1.0 on a live coupling. The
-% check that cannot be fooled: the declared multiplier read directly from
+% check used instead: the multiplier read directly from
 % the description, then three coarse steps with and without polymer, which
 % must move the rate controlled injector's pressure and transport the
 % concentration into the field.

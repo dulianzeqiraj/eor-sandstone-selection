@@ -10,13 +10,12 @@ function out = bl_proxy(pxy, design)
 %   the modified fractional flow, viscosified water during the slug, with an
 %   adsorption retardation delay and a single chase degradation knob.
 %
-%   pxy comes from bl_proxy_setup, which reads everything from the real model
-%   and the real diagnostics, so this proxy contains no number typed from
-%   memory. Its two calibration knobs are fitted to full resolution runs by
-%   bl_proxy_calibrate and their values ship with the results.
+%   pxy comes from bl_proxy_setup, which reads everything from the model and
+%   its flow diagnostics; no number is typed in by hand. Its two calibration knobs are fitted to full resolution runs by
+%   run_fast_design.m and their values are stored with the results.
 %
-%   HONESTY BOUNDARY: this function exists to SEARCH. Nothing it returns is
-%   ever reported as a result; the design it nominates goes to one full
+%   This function is used for search only. Nothing it returns is reported
+%   as a result; the design it nominates goes to one full
 %   resolution verification, and only that number enters the article.
 %
 %   design fields:

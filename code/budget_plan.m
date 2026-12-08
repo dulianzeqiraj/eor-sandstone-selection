@@ -7,14 +7,11 @@ function budget_plan(phase)
 %     the Latin hypercube training library, entirely parallel by nature;
 %
 %     the direct route, a generalized pattern search with COMPLETE POLLING,
-%     the parallel variant of the compass search named in Section 7: all
+%     the parallel variant of the compass search of Section 4.2: all
 %     six poll points of the three dimensional box are evaluated together,
 %     the poll accepts the best improvement, and the step halves when a
 %     poll fails. The call count is identical to the sequential variant, so
 %     the budget accounting is unchanged and only the wall clock moves.
-%
-%   Calls already made by the sequential attempt are reused from the
-%   preserved ledger rather than repeated.
 %
 %   budget_plan('init')   plan the first round
 %   budget_plan('step')   collect the last round, plan the next, or finish
@@ -38,20 +35,11 @@ case 'init'
     X = ctx.lb + Xn .* (ctx.ub - ctx.lb);
     Y = nan(N_LHS, 1);
 
-    % reuse whatever the sequential attempt already paid for
-    pf = fullfile(here, 'results', 'ledger_phase1.mat');
-    nReuse = 0;
-    if exist(pf, 'file')
-        S = load(pf); LED = S.LED;
-        for k = 1:numel(LED)
-            d = vecnorm(X - LED(k).u, 2, 2);
-            [dm, im] = min(d);
-            if dm < 1e-9 && isnan(Y(im))
-                Y(im) = LED(k).J; nReuse = nReuse + 1;
-            end
-        end
-    end
-    fprintf('LHS: %d designs, %d reused from the stopped run\n', N_LHS, nReuse);
+    % The first release could reuse values from the ledger of an earlier
+    % run that was stopped (ledger_phase1.mat). That file is lost, and the
+    % log of the stored run (budget_par.log) shows that none were reused,
+    % so the block was removed in December 2026.
+    fprintf('LHS: %d designs\n', N_LHS);
 
     st = struct('stage', 'lhs', 'round', 1, 'X', X, 'Y', Y, ...
                 'lb', ctx.lb, 'ub', ctx.ub, 'nCall', 0, ...

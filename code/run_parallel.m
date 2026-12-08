@@ -3,7 +3,6 @@ function run_parallel(stage)
 %
 %   run_parallel('budget')    the budget experiment's data collection
 %   run_parallel('analyze')   the verification round of budget_analyze
-%   run_parallel('validate')  the evaluator validation round
 %
 %   These replace the three shell drivers the study was run with, so that the
 %   released package is MATLAB throughout and a reader on any platform needs
@@ -12,11 +11,11 @@ function run_parallel(stage)
 %   decides what to evaluate, several MATLAB processes evaluate it together,
 %   and the planner is called again when they are done.
 %
-%   The separate processes matter and are not an optimization. Section 9.4 of
+%   The separate processes matter and are not an optimization. Section 4.2 of
 %   the paper measures how far a value moves between execution configurations,
 %   and the figure it reports for the parallel stage came from workers launched
 %   exactly this way. Collapsing them into one process would change the numbers
-%   by about a tenth of a per cent and quietly invalidate that measurement.
+%   by about a tenth of a per cent, and they would no longer match it.
 %
 %   A round is finished when every worker's output file exists, which is the
 %   signal the workers themselves write. Nothing here polls a process list.
@@ -62,19 +61,8 @@ switch lower(stage)
         run_round(fullfile(jobs, 'a1_in.mat'), NW, jobs);
         fprintf('=== verifikuar, %s ===\n', clock_str());
 
-    case 'validate'
-        validate_evaluator('emit');
-        [~, NW] = read_next(jobs);
-        for f = dir(fullfile(jobs, 'v0_out*.mat'))'
-            delete(fullfile(jobs, f.name));
-        end
-        fprintf('=== %d workers, %s ===\n', NW, clock_str());
-        run_round(fullfile(jobs, 'v0_in.mat'), NW, jobs);
-        fprintf('=== evaluated, %s ===\n', clock_str());
-        validate_evaluator('report');
-
     otherwise
-        error('run_parallel: stage must be budget, analyze or validate, not %s', stage);
+        error('run_parallel: stage must be budget or analyze, not %s', stage);
 end
 end
 

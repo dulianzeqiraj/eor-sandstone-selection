@@ -1,13 +1,12 @@
 function run_screening()
 %RUN_SCREENING  The selection layer end to end on three synthetic reservoirs.
 %
-%   Applies the gate and score machinery of the article's Section 5 to three
+%   Applies the criteria and graded scores of Section 2 of the paper to three
 %   synthetic sandstone property vectors, chosen to land in the three branches
 %   of the cascade: a deep light oil, a clay rich medium oil, and a shallow
 %   heavy oil. The vectors are inputs of this demonstration, stated as such;
 %   nothing here is a field claim. Prints the report and saves
-%   results/res_screening.mat with every matrix the article's Section 5 will
-%   quote.
+%   results/res_screening.mat with the matrices behind Section 5.1 of the paper.
 %
 %   The AHP pairwise matrix below is the declared judgment of this work:
 %   viscosity heaviest, then temperature, permeability, saturation, salinity,
@@ -96,11 +95,94 @@ for r = 1:numel(R)
         'S', S, 'topsis', Ct, 'rho', rho, 'shortlist', {char_join(C, short)});
 end
 
+% ---- sensitivity of the screening result to the property values ----------
+% Each numerical property is changed by up to 10% in either direction, one
+% at a time (201 values) and all together (the 2^10 combinations of -10% and
+% +10%). Recorded: whether the set of methods that pass, or the shortlist,
+% changes. Added for the revision of December 2026.
+props = {'api', 'visc', 'so', 'k', 'T', 'tds', 'hard', 'depth', 'h', 'na'};
+fac = linspace(0.9, 1.1, 201);
+OUT.sens = struct('name', {}, 'one', {}, 'nCorners', {}, 'nGateSets', {}, ...
+                  'nBaseGateSet', {}, 'nBaseShortlist', {});
+fprintf('\n=== SENSITIVITY OF THE SCREENING RESULT, PROPERTIES +/-10%% ===\n');
+for r = 1:numel(R)
+    p0 = R(r).p;
+    [g0, s0] = screen_one(C, p0, w, crit);
+    fprintf('\n--- %s ---\n', R(r).name);
+    one = struct('prop', {}, 'value', {}, 'factorNearest', {}, 'enter', {}, ...
+                 'leave', {}, 'shortlist', {});
+    for a = 1:numel(props)
+        hit = [];
+        for b = 1:numel(fac)
+            p = p0; p.(props{a}) = p0.(props{a}) * fac(b);
+            [g, sl] = screen_one(C, p, w, crit);
+            if ~isequal(g, g0) || ~isequal(sort(sl), sort(s0))
+                hit(end+1) = b; %#ok<AGROW>
+            end
+        end
+        if isempty(hit), continue; end
+        % report the change that occurs nearest to the original value, on
+        % each side of it
+        for side = [-1 1]
+            hs = hit(sign(fac(hit) - 1) == side);
+            if isempty(hs), continue; end
+            [~, i] = min(abs(fac(hs) - 1)); b = hs(i);
+            p = p0; p.(props{a}) = p0.(props{a}) * fac(b);
+            [g, sl] = screen_one(C, p, w, crit);
+            one(end+1) = struct('prop', props{a}, 'value', p.(props{a}), ...
+                'factorNearest', fac(b), ...
+                'enter', {char_join(C, find(g & ~g0)')}, ...
+                'leave', {char_join(C, find(~g & g0)')}, ...
+                'shortlist', {char_join(C, sl)}); %#ok<AGROW>
+            fprintf('%-6s x%.3f (value %.4g): enter {%s}, leave {%s}, shortlist {%s}\n', ...
+                props{a}, fac(b), p.(props{a}), strjoin(one(end).enter, '; '), ...
+                strjoin(one(end).leave, '; '), strjoin(one(end).shortlist, '; '));
+        end
+    end
+    if isempty(one), fprintf('no change for any single property\n'); end
+    nP = numel(props); nC = 2^nP;
+    Gs = false(nC, numel(g0)); sameS = false(nC, 1);
+    for c = 0:nC-1
+        p = p0;
+        for a = 1:nP
+            if bitget(c, a), f1 = 1.1; else, f1 = 0.9; end
+            p.(props{a}) = p0.(props{a}) * f1;
+        end
+        [g, sl] = screen_one(C, p, w, crit);
+        Gs(c+1, :) = g(:)';
+        sameS(c+1) = isequal(sort(sl), sort(s0));
+    end
+    nSets = size(unique(Gs, 'rows'), 1);
+    nBaseG = sum(all(Gs == repmat(g0(:)', nC, 1), 2));
+    fprintf('all properties together: %d combinations, %d distinct sets of passing methods, original set in %d, original shortlist in %d\n', ...
+            nC, nSets, nBaseG, sum(sameS));
+    OUT.sens(end+1) = struct('name', R(r).name, 'one', one, 'nCorners', nC, ...
+        'nGateSets', nSets, 'nBaseGateSet', nBaseG, 'nBaseShortlist', sum(sameS));
+end
+
 save(fullfile(here, 'results', 'res_screening.mat'), '-v7', 'OUT');
 fprintf('\nSaved: results/res_screening.mat\n');
 end
 
 % ==========================================================================
+function [gate, short] = screen_one(C, p, w, crit)
+% criteria, score and shortlist for one property set, as in the main loop
+nm = numel(C.methods); nc = numel(crit);
+gate = false(nm, 1); M = zeros(nm, nc);
+for i = 1:nm
+    mth = C.methods(i);
+    gate(i) = eval_gates(mth, p);
+    for j = 1:nc
+        M(i, j) = trap(mth.memb.(crit{j}), p.(crit{j}));
+    end
+end
+S = double(gate) .* (M * w);
+[~, order] = sort(S, 'descend');
+short = order(ismember(order, find(gate)));
+short = short(1:min(3, numel(short)));
+short = short(:)';
+end
+
 function s = vec(name, p)
 s = struct('name', name, 'p', p);
 end

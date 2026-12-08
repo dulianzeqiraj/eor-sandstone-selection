@@ -1,10 +1,10 @@
 function ctx = spe10_ctx(varargin)
 %SPE10_CTX  The SPE10 sector evaluator, same contract as coarse_ctx.
 %
-%   Builds the heterogeneity stress case the manuscript's Section 9.5 owes:
+%   Builds the more heterogeneous case used in Section 5.7 of the paper:
 %   a sector of SPE10 model 2 restricted to Upper Ness layers, the fluvial
 %   channel interval whose permeability contrast is far beyond the Egg's,
-%   which is exactly what the stress test is for. The Tarbert interval
+%   which is what the test needs. The Tarbert interval
 %   (layers 1 to 35) is smoother and would stress nothing.
 %
 %   Every field matches coarse_ctx so coarse_eval, the ledgers and the
@@ -13,7 +13,7 @@ function ctx = spe10_ctx(varargin)
 %   the polymer description and the price deck are this study's, byte
 %   identical to the Egg runs through their single sources.
 %
-%   Declared choices, all CALIBRATE flagged and printed by the wiring probe:
+%   Choices of this study, printed by the wiring probe:
 %     'layers'  Upper Ness window, default 46:50
 %     'I','J'   areal window, default 1:60 and 1:110
 %   The defaults give a sector near twice the Egg's cell count, so one

@@ -1,11 +1,11 @@
 function net = mlp_train(X, y, opts)
 %MLP_TRAIN  A small multilayer perceptron ensemble, no toolbox required.
 %
-%   net = mlp_train(X, y, opts) fits the map of Section 8.2, one hidden
+%   net = mlp_train(X, y, opts) fits the map of Eq. 10 of the paper, one hidden
 %   layer with tanh units, squared loss with an L2 penalty, trained by Adam
 %   on standardized inputs and outputs. Several independently initialized
-%   networks are fitted and their mean is the prediction, their spread the
-%   uncertainty the trust gate reads.
+%   networks are fitted and their mean is the prediction, their spread its
+%   uncertainty.
 %
 %   The implementation is deliberately self contained: a published workflow
 %   should not depend on which toolboxes a reader happens to license, and

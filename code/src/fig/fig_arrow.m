@@ -4,8 +4,7 @@ function fig_arrow(p1, p2, S, lab, side)
 %   annotation() places arrows in figure coordinates, so an arrow drawn to
 %   match a box moves away from it the moment the axes change. Drawing the
 %   shaft and the head as ordinary graphics in the same data units as the
-%   boxes keeps them together, which is the whole reason the schematic
-%   figures are redrawn.
+%   boxes keeps them together.
 %
 %   side is 'l' or 'r' and puts the label clear of the shaft on that side;
 %   the default keeps the old behaviour of nudging it up and right.

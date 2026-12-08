@@ -2,16 +2,15 @@ function amortize_stage2()
 %AMORTIZE_STAGE2  The amortization account, re scored from stored trajectories.
 %
 %   Stage 1 counted the simulator calls each route needs for each re asked
-%   question of amortization_design.md. This stage supplies the values, for
+%   question of the repricing exercise. This stage supplies the values, for
 %   every route that can be answered without buying a new search: the
 %   library, rebuilt with trajectories by run_amortize_lib, and the proxy
 %   route's nominees, evaluated with trajectories by run_amortize_nominees.
-%   Both are re scored here under every question's deck at no simulator
-%   cost, which is the whole point the account exists to demonstrate.
+%   Both are re scored here under the deck of each question, with no new
+%   simulation.
 %
-%   The direct route is absent by decision, not by oversight: its answer to
-%   a moved deck is a new search of thirteen calls, and this study did not
-%   buy it. The manuscript says so.
+%   The direct route is not included: its answer to a changed deck is a new
+%   search of thirteen calls, which was not run. The paper says so.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);
@@ -61,8 +60,7 @@ for q = 1:numel(Q)
     A(q).libBest = bestL; A(q).libArg = Xin(bi,:);
     A(q).proxyBest = bestN; A(q).proxyArg = Un(ni,:);
     A(q).gap = bestN - bestL;
-    % the declared change itself, so the manuscript's statement of each
-    % question is gated by the same harness as its result
+    % the change that defines the question, stored with its result
     A(q).oil_usd_bbl = Eq.oil_usd_m3 * bbl;
     A(q).wprod_usd_bbl = Eq.wprod_usd_m3 * bbl;
     A(q).ubSlug = ubs;

@@ -1,15 +1,14 @@
 function budget_analyze(stage)
-%BUDGET_ANALYZE  The three route comparison of Section 8.3, in two phases.
+%BUDGET_ANALYZE  The comparison of search methods of Section 5.6, in two phases.
 %
-%   The verification calls the cheap routes owe are independent, so they run
+%   The verification calls of the cheap routes are independent, so they run
 %   in parallel workers like the collection did:
 %
 %   budget_analyze('emit')    rank with the proxy, train the surrogates, and
 %                             write out every design that needs verifying
 %   budget_analyze('report')  read the verifications and assemble Table 8
 %
-%   THREE DECLARED CAPS, because compute is finite and a stated bound is
-%   honest where a silent truncation is not:
+%   Three limits on the computation:
 %     each cheap route verifies at most VER_CAP nominees;
 %     the surrogate trains on at most the library that exists;
 %     the direct route reports at most the calls its trace contains.
@@ -95,10 +94,8 @@ case 'report'
         S = load(fullfile(d(i).folder, d(i).name));
         J(S.idx) = S.J(S.idx);
     end
-    % A verification may fail to converge rather than merely be slow. The
-    % honest handling is to name it and carry on with what did verify: a
-    % route is then scored on its remaining nominees, and the table says
-    % so. Silently dropping it, or waiting forever, would both be worse.
+    % A verification may fail to converge. It is then reported by name and
+    % the route is scored on its remaining nominees; the table says so.
     miss = find(isnan(J));
     for m = miss(:)'
         fprintf(['NOT VERIFIED: %s nominee slug %.3f c %.3f start %.3f, ' ...

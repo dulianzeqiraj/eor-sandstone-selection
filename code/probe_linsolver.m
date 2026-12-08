@@ -1,14 +1,13 @@
 function probe_linsolver()
 %PROBE_LINSOLVER  Can the verification runs themselves be made faster?
 %
-%   The proxy makes the search free, but zero fabrication keeps one full
-%   resolution run per reported number, and that run currently costs eleven
-%   to twenty five minutes. Most of it is linear solves. This probe times
+%   The proxy makes the search cheap, but every reported number still needs
+%   one full resolution run, and that run costs eleven to twenty five
+%   minutes. Most of it is linear solves. This probe times
 %   the same eight step schedule under the default direct solver and under
 %   CPR with AMGCL from the linearsolvers module, and prints the ratio. If
-%   AMGCL's binaries work on this machine, every verification run shrinks by
-%   the printed factor at identical convergence tolerances, which is what
-%   pulls the last mile toward the five minute envelope.
+%   AMGCL's binaries work on this machine, every verification run is faster by
+%   the printed factor at the same convergence tolerances.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);

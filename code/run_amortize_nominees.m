@@ -1,10 +1,10 @@
 function run_amortize_nominees(useParallel)
 %RUN_AMORTIZE_NOMINEES  Verify the proxy route's answers to the deck questions.
 %
-%   The proxy route ranks for free under any deck, but Section 8.3 counts
+%   The proxy route ranks for free under any deck, but Supplementary Section S-2 counts
 %   only VERIFIED answers, and a verified value under a moved deck needs the
 %   design's rate trajectory. This evaluates the union of the route's
-%   nominee lists across the three questions of amortization_design.md, with
+%   nominee lists across the three questions of the repricing, with
 %   trajectories stored, so that every one of them can be re scored under
 %   any future deck at no further simulator cost.
 %

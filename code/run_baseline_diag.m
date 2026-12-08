@@ -10,8 +10,8 @@ function run_baseline_diag()
 %   forty simulations of a blind search.
 %
 %   The total injection rate stays fixed at the reference value throughout,
-%   which is the protocol's fairness rule, and no rate is allowed below
-%   twenty percent of the mean, so no injector is silently shut in.
+%   so that every allocation injects the same water, and no rate is allowed
+%   below twenty percent of the mean, so that no injector is shut in.
 %
 %   Nothing from the coarse evaluator or the diagnostics is reported: the
 %   winning allocation and the reference are both re simulated on the full

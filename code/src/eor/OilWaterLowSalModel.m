@@ -6,7 +6,7 @@ classdef OilWaterLowSalModel < GenericSurfactantPolymerModel
 % milliliters of oil, because the legacy equations read fluid.krW directly
 % and never consult the state function groupings where the salinity
 % interpolation lived. The generic framework does consult them, and the
-% species bisection of the surfactant saga measured this exact
+% species bisection of the surfactant tests (probe_sp_bisect) found this
 % configuration, generic class with only the polymer species active, as
 % stable. So: generic class, surfactant neutralized in the fluid, polymer
 % neutralized into a passive salt tracer, and the relative permeability

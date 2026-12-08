@@ -1,5 +1,5 @@
 function run_ensemble(reals, useParallel)
-%RUN_ENSEMBLE  The uncertainty bands the protocol owes, across Egg members.
+%RUN_ENSEMBLE  Low salinity and combination runs on the Egg ensemble members.
 %
 %   For each ensemble realization r, three full schedule simulations of the
 %   generic low salinity model class, byte identical in construction to the
@@ -10,11 +10,12 @@ function run_ensemble(reals, useParallel)
 %     combo  continuous polymer at the NPV optimal concentration in diluted
 %            water, the manuscript's best verified design
 %
-%   Every increment is measured against the SAME realization's null, so the
-%   bands answer "does the ordering survive the geology", not "how good is
-%   realization r". The polymer solo leg is deliberately absent: it lives in
-%   the legacy class, and rerunning the class swap per member would price a
-%   comparison the manuscript already bounds by the 0.096 percent floor.
+%   Every increment is measured against the null of the same realization,
+%   so the ranges show whether the order of the methods holds across
+%   realizations, not how good each realization is. The polymer solo leg is
+%   not run: it lives in
+%   the legacy class, and rerunning the class swap per member would repeat a
+%   comparison already bounded by the 0.096 percent difference between them.
 %
 %   Resume safe: a realization with an existing results/res_ens_r<k>.mat is
 %   skipped, so the loop can be stopped and rerun. Cost, calibrated on the

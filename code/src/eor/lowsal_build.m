@@ -1,4 +1,4 @@
-function [model, state0p, W0, isProd, inj, P, model0] = lowsal_build(mode, realization)
+function [model, state0p, W0, isProd, inj, P, model0] = lowsal_build(mode, realization, ovr)
 %LOWSAL_BUILD  The single source of the low salinity construction.
 %
 %   Salt rides the polymer transport as a passive tracer: viscosity
@@ -10,8 +10,8 @@ function [model, state0p, W0, isProd, inj, P, model0] = lowsal_build(mode, reali
 %   families are compositions of the deck's own AD safe functions with
 %   affine maps, so no new interpolation machinery enters.
 %
-%   Declared inputs, CALIBRATE against Jerauld et al. (2008) and the
-%   Endicott demonstration:
+%   Assumed inputs, not calibrated; Section 5.4 of the paper reports the
+%   sensitivity of the result to them:
 %     cHS   connate and high salinity injection, kg/m3 TDS
 %     cLS   the low salinity injection, kg/m3 TDS
 %     dSor  residual oil reduction under full low salinity
@@ -19,7 +19,7 @@ function [model, state0p, W0, isProd, inj, P, model0] = lowsal_build(mode, reali
 
 if nargin < 1, mode = 'ls'; end
 % Realization 0 is the base Egg deck every stored result of the article used;
-% 1 to 100 are the ensemble members, for the bands of the protocol.
+% 1 to 100 are the ensemble members (Table 7 of the paper uses 1 to 10).
 if nargin < 2, realization = 0; end
 
 run(fullfile(mrst_root(), 'startup.m'));
@@ -34,10 +34,18 @@ isProd = [W0.sign] < 0;
 inj = find(~isProd);
 
 P = struct();
-P.cHS   = 35;      % kg/m3, seawater scale connate            [CALIBRATE]
-P.cLS   = 1.75;    % kg/m3, twenty fold dilution              [CALIBRATE]
-P.dSor  = 0.05;    % residual oil reduction at full dilution  [CALIBRATE]
-P.fwEnd = 0.9;     % water endpoint multiplier at full dilution [CALIBRATE]
+P.cHS   = 35;      % kg/m3, seawater scale connate            [assumed]
+P.cLS   = 1.75;    % kg/m3, twenty fold dilution              [assumed]
+P.dSor  = 0.05;    % residual oil reduction at full dilution  [assumed]
+P.fwEnd = 0.9;     % water endpoint multiplier at full dilution [assumed]
+P.cTh   = P.cHS;   % salinity above which the high salinity curves apply
+% Optional third argument: a struct whose fields replace the declared inputs
+% above (dSor, fwEnd, cLS, cHS, cTh). Used by run_lowsal_sens.m only; every
+% other caller passes two arguments and gets the declared values unchanged.
+if nargin >= 3 && isstruct(ovr)
+    fn = fieldnames(ovr);
+    for kOvr = 1:numel(fn), P.(fn{kOvr}) = ovr.(fn{kOvr}); end
+end
 
 % endpoints of the Egg curves, read numerically from the functions
 S = linspace(0, 1, 2001)';
@@ -110,7 +118,7 @@ f.krPts.ow = [f.krPts.ow(1, :); f.krPts.ow(1, :)];
 
 f.krW_HS = krW_HS;  f.krO_HS = krO_HS;
 f.krW_LS = krW_LS;  f.krO_LS = krO_LS;
-f.cHS = P.cHS;      f.cLS = P.cLS;
+f.cHS = P.cTh;      f.cLS = P.cLS;
 
 model = OilWaterLowSalModel(G, rock, f);
 model.useCNVConvergence = true;

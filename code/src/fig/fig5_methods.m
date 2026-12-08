@@ -1,22 +1,11 @@
 function fig5_methods()
-%FIG5_METHODS  The verified chemical family on one pair of axes.
+%FIG5_METHODS  Incremental recovery against incremental NPV (Fig. 5 of the paper).
 %
-%   Figure 5 answers the operator's question directly: what does each method
-%   deliver, and what does it cost to deliver it. Incremental recovery runs
-%   up the vertical axis and discounted value across the horizontal, so a
-%   method that recovers more oil for less money sits toward the upper
-%   right, and the frontier the polymer designs trace is visible as a
-%   frontier rather than as a table.
-%
-%   Every point is read from the stored results of the verified runs; the
-%   figure holds no number of its own.
-%
-%   Redrawn September 2026 at the SPE single column width. The legend was
-%   the problem: it took a quarter of the panel, and its two polymer
-%   entries carried the same colour and the same marker, so the reader
-%   could not tell which point was which. The points are labelled where
-%   they sit instead, which is what a five point scatter wants, and the
-%   legend is gone.
+%   One point for each full-resolution case of Table 5 that has an NPV,
+%   read from the stored results, and an open symbol for the sum of the
+%   separate polymer and low-salinity increments. The points are labelled
+%   where they sit; there is no legend.
+
 
 S = fig_style();
 here = fileparts(fileparts(fileparts(mfilename('fullpath'))));
@@ -46,9 +35,9 @@ plot(fx, fy, '-', 'Color', S.tint(S.col(2,:), 0.45), 'LineWidth', 1);
 pts = { VD(1).dNPV/1e6, 100*VD(1).dNp/OOIP, S.col(2,:), 'o', ...
         'polymer, 1.2 PV',        'right',  -1.1,  -0.55; ...
         VD(2).dNPV/1e6, 100*VD(2).dNp/OOIP, S.col(2,:), '^', ...
-        'polymer, continuous',    'right',  -1.1,   0.75; ...
+        'polymer, 2.4 PV',        'right',  -1.1,   0.75; ...
         L.dNPV/1e6,     100*L.dRF,          S.col(3,:), 's', ...
-        'low salinity',           'left',    1.3,   0.10; ...
+        'low-salinity',           'left',    1.3,   0.10; ...
         C.dNPV/1e6,     100*C.dRF,          S.col(4,:), 'd', ...
         'combination',            'right',  -1.6,  -0.95 };
 
@@ -60,21 +49,21 @@ for k = 1:size(pts,1)
          'FontSize', S.fsSmall, 'Color', pts{k,3});
 end
 
-% the baseline sits at the origin by construction, and saying so is the point
+% the baseline sits at the origin by construction
 plot(0, 0, '+', 'Color', S.col(1,:), 'MarkerSize', 8, 'LineWidth', 1.2);
-text(1.3, 0.35, 'optimized waterflood', 'FontSize', S.fsSmall, ...
+text(1.3, 0.35, 'reference waterflood', 'FontSize', S.fsSmall, ...
      'Color', S.col(1,:), 'VerticalAlignment', 'middle');
 
-% the star and the diamond nearly coincide, which is the additivity result,
-% so one leader serves both rather than two labels fighting for the space
+% the star and the diamond nearly coincide (the increments add), so one
+% leader serves both
 text(xa - 1.0, ya + 1.55, 'sum of the two', 'HorizontalAlignment', 'right', ...
      'FontSize', S.fsSmall, 'Color', S.grey, 'VerticalAlignment', 'middle');
-text(xa - 1.0, ya + 0.75, 'solo results', 'HorizontalAlignment', 'right', ...
+text(xa - 1.0, ya + 0.75, 'separate results', 'HorizontalAlignment', 'right', ...
      'FontSize', S.fsSmall, 'Color', S.grey, 'VerticalAlignment', 'middle');
 line([xa - 0.9, xa - 0.15], [ya + 0.80, ya + 0.35], 'Color', S.faint, ...
      'LineWidth', 0.7);
 
-xlabel('Incremental NPV (million USD)');
+xlabel('Incremental NPV (USD million)');
 ylabel('Incremental Recovery (% of OOIP)');
 xlim([xLo xHi]); ylim([yLo yHi]);
 grid on; set(ax, 'GridAlpha', 0.08);

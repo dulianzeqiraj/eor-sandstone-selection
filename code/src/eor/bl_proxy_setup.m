@@ -9,7 +9,7 @@ function pxy = bl_proxy_setup()
 %   read from the objects the full simulations use.
 %
 %   The two calibration knobs start at neutral values and are overwritten by
-%   bl_proxy_calibrate against full resolution runs:
+%   run_fast_design.m against full resolution runs:
 %     Dads        adsorption retardation strength, starts from the declared
 %                 adsorption capacity
 %     gammaChase  fraction of the polymer benefit retained by the chase,

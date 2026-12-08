@@ -6,11 +6,11 @@ function probe_sp()
 %   declared as such: PLYVISC, PLYADS, PLMIXPAR, PLYSHEAR for the polymer,
 %   SURFST, SURFCAPD, SURFVISC, SURFADS for the surfactant, and the tutorial
 %   injection concentrations, 2 kg/m3 polymer with 20 kg/m3 surfactant.
-%   Everything carries the CALIBRATE flag for the pass against Sheng (2011).
+%   All of these are assumed values; none was calibrated.
 %
 %   The probe does four things, none of them a result: read the deck and
-%   print which chemical fields it generates, so the merge list is measured
-%   rather than remembered; merge that chemistry onto the Egg fluid; build
+%   print which chemical fields it generates; merge that chemistry onto the
+%   Egg fluid; build
 %   the SP model, generic class first, three phase class as fallback; run a
 %   short smoke test with both species injected and check both mass
 %   balances.
@@ -44,7 +44,7 @@ for i = 1:numel(chem)
 end
 % The tutorial deck carries two saturation regions, so its rock chemistry
 % constants arrive as per region vectors; the Egg model is single region,
-% and region one is the declared choice, printed so nothing is silent.
+% and region one is used; the choice is printed.
 for cf = {'dps','rrf','rhoR','adsInx','adsMax','cpmax','csmax','mixPar', ...
           'rhoRSft','adsInxSft'}
     nm = cf{1};
@@ -67,7 +67,7 @@ fprintf('muWSft renormalized by %.4g so the zero surfactant multiplier is one\n'
 % Shear thinning is excluded at this stage, the declared choice matching the
 % polymer line, which also runs without shear; the tutorial ships a NOSHEAR
 % variant for the same reason. The shear machinery divides by face fluxes
-% and is the standing suspect for non finite values on stagnant faces.
+% and is the likely source of non finite values on stagnant faces.
 if isfield(f, 'plyshearMult')
     f = rmfield(f, 'plyshearMult');
     fprintf('plyshearMult dropped: no shear, matching the polymer line\n');
@@ -114,8 +114,8 @@ day = 86400;
 W0 = tc.schedule.control(1).W;
 isProd = [W0.sign] < 0;
 inj = find(~isProd);
-cp_inj = 2.0;      % kg/m3, the tutorial's WPOLYMER value      [CALIBRATE]
-cs_inj = 20.0;     % kg/m3, the tutorial's WSURFACT value      [CALIBRATE]
+cp_inj = 2.0;      % kg/m3, the tutorial's WPOLYMER value      [assumed]
+cs_inj = 20.0;     % kg/m3, the tutorial's WSURFACT value      [assumed]
 
 Wp = W0;
 for i = 1:numel(Wp), Wp(i).cp = 0; Wp(i).cs = 0; end

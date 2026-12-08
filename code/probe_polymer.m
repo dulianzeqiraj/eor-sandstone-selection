@@ -2,18 +2,17 @@ function probe_polymer()
 %PROBE_POLYMER  Wiring test for polymer flooding on the Egg case.
 %
 %   Three jobs, none of them a result:
-%     1. read the actual fluid of egg_wo and print it, so every later choice
-%        starts from what the model really contains rather than from memory;
+%     1. read the actual fluid of egg_wo and print it, so that later choices
+%        start from what the model contains;
 %     2. attach a declared polymer description to that fluid and build the
 %        ad-eor polymer model;
 %     3. run a short coarse smoke test and check the polymer mass balance,
 %        injected equals in place plus adsorbed plus produced, which is the
-%        cheapest loud detector of a miswired transport equation.
+%        cheapest check for a wrongly connected transport equation.
 %
-%   The polymer description here is a set of DECLARED INPUTS of this study,
-%   in the range of the HPAM literature, and each carries a CALIBRATE note:
-%   the values are fixed against Sheng (2011) during the calibration pass,
-%   and nothing downstream treats them as measurements.
+%   The polymer description is a set of assumed inputs of this study, in
+%   the HPAM ranges of Sheng (2011). None was calibrated, and nothing
+%   downstream treats them as measurements.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);

@@ -5,7 +5,7 @@ function probe_sp_nan()
 %   evaluates the model's property functions one by one and the residual
 %   equations of the failing fourth step, printing the finiteness of each.
 %   The first property or equation that carries a NaN or an Inf names the
-%   defect; no further guessing after that.
+%   defect.
 
 here = fileparts(mfilename('fullpath'));
 cd(here);
